@@ -1,0 +1,150 @@
+{
+  "passed": true,
+  "checked_count": 18,
+  "checks": [
+    {
+      "filename": "ppvs20goldclust.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs20lampinf.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs10fireice.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs25btygold.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvswayssanator.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs25dwarves_new.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs4096mystery.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs7776secrets.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs20cbrhst.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvswaysladythf.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs20bigmass.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs20octobeer.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs15fairytale.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs20fh.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs20asgard.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs40sh.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs1ball.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    },
+    {
+      "filename": "ppvs5balidragon.webp",
+      "source_hash_unchanged": true,
+      "sample_hash_matches_source": true,
+      "result_size_matches": true,
+      "result_is_png": true,
+      "outside_mask_changed_pixels": 0
+    }
+  ]
+}
