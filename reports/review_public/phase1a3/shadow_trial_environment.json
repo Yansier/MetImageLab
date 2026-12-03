@@ -1,0 +1,10 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "torch": "2.0.1+cu117",
+  "device": "cuda",
+  "cuda": "11.7",
+  "LaMa_sha256": "7ba7aa7ac37a4d41fdbbeba3a2af7ead18058552997e3a3cd1a3b2210c9e6b4c",
+  "ocr_init_seconds": 0.2908700000261888,
+  "lama_init_seconds": 1.951623999979347,
+  "format": "WEBP"
+}

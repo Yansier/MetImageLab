@@ -1,0 +1,1567 @@
+{
+  "PRAGMATICPLAY/ppvs20ninjapower.webp": [
+    {
+      "polygon": [
+        [
+          43.5,
+          197.5
+        ],
+        [
+          179.5,
+          197.5
+        ],
+        [
+          179.5,
+          221.5
+        ],
+        [
+          43.5,
+          221.5
+        ]
+      ],
+      "text": "POWER OF",
+      "confidence": 0.9927186295390129,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          61.0,
+          224.0
+        ],
+        [
+          162.5,
+          224.0
+        ],
+        [
+          162.5,
+          251.5
+        ],
+        [
+          61.0,
+          251.5
+        ]
+      ],
+      "text": "NINJA",
+      "confidence": 0.9968465924263,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9583431013992855,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs50dmdcascade.webp": [
+    {
+      "polygon": [
+        [
+          52.0,
+          200.0
+        ],
+        [
+          171.5,
+          200.0
+        ],
+        [
+          171.5,
+          219.0
+        ],
+        [
+          52.0,
+          219.0
+        ]
+      ],
+      "text": "DIAMOND",
+      "confidence": 0.9897664189338684,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          36.0,
+          224.5
+        ],
+        [
+          186.0,
+          224.5
+        ],
+        [
+          186.0,
+          251.0
+        ],
+        [
+          36.0,
+          251.0
+        ]
+      ],
+      "text": "CASCADE",
+      "confidence": 0.994797842843192,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.965331073318209,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20lvlup.webp": [
+    {
+      "polygon": [
+        [
+          20.0,
+          221.5
+        ],
+        [
+          201.0,
+          221.5
+        ],
+        [
+          201.0,
+          249.5
+        ],
+        [
+          20.0,
+          249.5
+        ]
+      ],
+      "text": "PUB KINGS",
+      "confidence": 0.9392239451408386,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.965708681515285,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs5ultrab.webp": [
+    {
+      "polygon": [
+        [
+          67.5,
+          197.5
+        ],
+        [
+          155.0,
+          198.0
+        ],
+        [
+          155.0,
+          221.0
+        ],
+        [
+          67.5,
+          220.0
+        ]
+      ],
+      "text": "ULTRA",
+      "confidence": 0.9845236539840698,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          64.5,
+          223.0
+        ],
+        [
+          157.5,
+          223.0
+        ],
+        [
+          157.5,
+          252.0
+        ],
+        [
+          64.5,
+          252.0
+        ]
+      ],
+      "text": "BURN",
+      "confidence": 0.9962524175643921,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9532524347305298,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvswaystimber.webp": [
+    {
+      "polygon": [
+        [
+          62.0,
+          199.5
+        ],
+        [
+          161.0,
+          199.5
+        ],
+        [
+          161.0,
+          219.5
+        ],
+        [
+          62.0,
+          219.5
+        ]
+      ],
+      "text": "TIMBER",
+      "confidence": 0.9937552511692047,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          46.0,
+          224.0
+        ],
+        [
+          175.0,
+          224.0
+        ],
+        [
+          175.0,
+          252.0
+        ],
+        [
+          46.0,
+          252.0
+        ]
+      ],
+      "text": "STACKS",
+      "confidence": 0.9922719399134318,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATICPLAY",
+      "confidence": 0.9885538174555852,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs15godsofwar.webp": [
+    {
+      "polygon": [
+        [
+          98.5,
+          166.5
+        ],
+        [
+          111.5,
+          166.5
+        ],
+        [
+          111.5,
+          174.5
+        ],
+        [
+          98.5,
+          174.5
+        ]
+      ],
+      "text": "P",
+      "confidence": 0.24368299543857574,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          10.0,
+          198.5
+        ],
+        [
+          211.0,
+          198.0
+        ],
+        [
+          211.0,
+          219.5
+        ],
+        [
+          10.5,
+          220.0
+        ]
+      ],
+      "text": "ZEUS VS HADES",
+      "confidence": 0.9673296213150024,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          10.0,
+          226.5
+        ],
+        [
+          212.0,
+          226.5
+        ],
+        [
+          212.0,
+          251.0
+        ],
+        [
+          10.0,
+          251.0
+        ]
+      ],
+      "text": "GODS OF WAR",
+      "confidence": 0.9412607767365195,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.0
+        ],
+        [
+          188.5,
+          266.0
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9676210624831063,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs10egyptcls.webp": [
+    {
+      "polygon": [
+        [
+          8.0,
+          199.5
+        ],
+        [
+          212.5,
+          198.5
+        ],
+        [
+          212.5,
+          218.5
+        ],
+        [
+          8.0,
+          219.5
+        ]
+      ],
+      "text": "ANCIENTEGYPT",
+      "confidence": 0.9953141361474991,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          44.5,
+          224.5
+        ],
+        [
+          178.5,
+          224.5
+        ],
+        [
+          178.5,
+          250.5
+        ],
+        [
+          44.5,
+          250.5
+        ]
+      ],
+      "text": "CLASSIC",
+      "confidence": 0.9935103399412972,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATICPLAY",
+      "confidence": 0.9874367072032049,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20sugrushss.webp": [
+    {
+      "polygon": [
+        [
+          28.0,
+          199.0
+        ],
+        [
+          194.0,
+          199.0
+        ],
+        [
+          194.0,
+          220.0
+        ],
+        [
+          28.0,
+          220.0
+        ]
+      ],
+      "text": "SUGAR RUSH",
+      "confidence": 0.9694737553596496,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          6.0,
+          228.5
+        ],
+        [
+          215.0,
+          228.5
+        ],
+        [
+          215.0,
+          248.5
+        ],
+        [
+          6.0,
+          248.5
+        ]
+      ],
+      "text": "SUPER SCATTER",
+      "confidence": 0.9714407554039588,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9667475819587708,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20shmnarise.webp": [
+    {
+      "polygon": [
+        [
+          49.0,
+          198.0
+        ],
+        [
+          174.5,
+          198.0
+        ],
+        [
+          174.5,
+          220.0
+        ],
+        [
+          49.0,
+          220.0
+        ]
+      ],
+      "text": "GATES OF",
+      "confidence": 0.9794747978448868,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          43.5,
+          224.0
+        ],
+        [
+          177.5,
+          224.0
+        ],
+        [
+          177.5,
+          251.0
+        ],
+        [
+          43.5,
+          251.0
+        ]
+      ],
+      "text": "PYROTH",
+      "confidence": 0.9953599274158478,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATICPLAY",
+      "confidence": 0.987903200663053,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs25wildies.webp": [
+    {
+      "polygon": [
+        [
+          41.5,
+          220.5
+        ],
+        [
+          181.5,
+          221.5
+        ],
+        [
+          181.0,
+          250.0
+        ],
+        [
+          41.5,
+          249.0
+        ]
+      ],
+      "text": "WILDIES",
+      "confidence": 0.9918657541275024,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.0
+        ],
+        [
+          188.5,
+          266.0
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9565649713788714,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20earthquake.webp": [
+    {
+      "polygon": [
+        [
+          54.0,
+          192.5
+        ],
+        [
+          170.0,
+          194.0
+        ],
+        [
+          169.5,
+          222.0
+        ],
+        [
+          53.5,
+          220.5
+        ]
+      ],
+      "text": "CYCLOPS",
+      "confidence": 0.993350693157741,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          51.5,
+          223.5
+        ],
+        [
+          169.0,
+          223.5
+        ],
+        [
+          169.0,
+          252.0
+        ],
+        [
+          51.5,
+          252.0
+        ]
+      ],
+      "text": "SMASH",
+      "confidence": 0.9911656022071839,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          33.0,
+          266.0
+        ],
+        [
+          188.0,
+          266.0
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          33.0,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9656208455562592,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs10firestrike2.webp": [
+    {
+      "polygon": [
+        [
+          31.0,
+          200.0
+        ],
+        [
+          191.0,
+          200.0
+        ],
+        [
+          191.0,
+          219.5
+        ],
+        [
+          31.0,
+          219.5
+        ]
+      ],
+      "text": "FIRESTRIKE",
+      "confidence": 0.9898170828819275,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          99.5,
+          226.0
+        ],
+        [
+          120.0,
+          226.0
+        ],
+        [
+          120.0,
+          253.0
+        ],
+        [
+          99.5,
+          253.0
+        ]
+      ],
+      "text": "2",
+      "confidence": 0.9998623132705688,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9625120418412345,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs243discolady.webp": [
+    {
+      "polygon": [
+        [
+          73.5,
+          197.5
+        ],
+        [
+          149.5,
+          199.0
+        ],
+        [
+          149.0,
+          221.0
+        ],
+        [
+          73.0,
+          220.0
+        ]
+      ],
+      "text": "DISCO",
+      "confidence": 0.9899691700935364,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          66.5,
+          222.5
+        ],
+        [
+          157.0,
+          222.5
+        ],
+        [
+          157.0,
+          252.5
+        ],
+        [
+          66.5,
+          252.5
+        ]
+      ],
+      "text": "LADY",
+      "confidence": 0.9914267063140869,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9244290164538792,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20clustwild.webp": [
+    {
+      "polygon": [
+        [
+          65.5,
+          198.0
+        ],
+        [
+          157.0,
+          199.0
+        ],
+        [
+          157.0,
+          220.5
+        ],
+        [
+          65.0,
+          219.5
+        ]
+      ],
+      "text": "STICKY",
+      "confidence": 0.9847947557767233,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          67.5,
+          223.0
+        ],
+        [
+          154.0,
+          223.0
+        ],
+        [
+          154.0,
+          252.5
+        ],
+        [
+          67.5,
+          252.5
+        ]
+      ],
+      "text": "BEES",
+      "confidence": 0.9948865920305252,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          33.0,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          33.0,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATICPLAY",
+      "confidence": 0.9845983202640827,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20amuleteg.webp": [
+    {
+      "polygon": [
+        [
+          51.0,
+          198.5
+        ],
+        [
+          172.5,
+          199.0
+        ],
+        [
+          172.5,
+          220.0
+        ],
+        [
+          50.5,
+          219.5
+        ]
+      ],
+      "text": "FORTUNE",
+      "confidence": 0.9940027339117867,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          46.5,
+          223.0
+        ],
+        [
+          176.0,
+          223.0
+        ],
+        [
+          176.0,
+          252.0
+        ],
+        [
+          46.5,
+          252.0
+        ]
+      ],
+      "text": "OF GIZA",
+      "confidence": 0.9784037726266044,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          33.0,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          33.0,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATICPLAY",
+      "confidence": 0.9859456419944763,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20olympgate.webp": [
+    {
+      "polygon": [
+        [
+          49.0,
+          197.5
+        ],
+        [
+          174.5,
+          197.5
+        ],
+        [
+          174.5,
+          220.5
+        ],
+        [
+          49.0,
+          220.5
+        ]
+      ],
+      "text": "GATES OF",
+      "confidence": 0.9941564798355103,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          31.0,
+          224.0
+        ],
+        [
+          190.5,
+          224.0
+        ],
+        [
+          190.5,
+          252.0
+        ],
+        [
+          31.0,
+          252.0
+        ]
+      ],
+      "text": "OLYMPUS",
+      "confidence": 0.9940731866019112,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.0,
+          266.5
+        ],
+        [
+          188.0,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.954425036907196,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20sbxmas.webp": [
+    {
+      "polygon": [
+        [
+          97.0,
+          111.0
+        ],
+        [
+          123.5,
+          107.5
+        ],
+        [
+          126.5,
+          130.5
+        ],
+        [
+          100.0,
+          133.5
+        ]
+      ],
+      "text": "S",
+      "confidence": 0.45015451312065125,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          8.0,
+          201.0
+        ],
+        [
+          215.0,
+          201.0
+        ],
+        [
+          215.0,
+          219.5
+        ],
+        [
+          8.0,
+          219.5
+        ]
+      ],
+      "text": "SWEET BONANZA",
+      "confidence": 0.9731482771726755,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          62.0,
+          224.0
+        ],
+        [
+          158.5,
+          224.0
+        ],
+        [
+          158.5,
+          252.0
+        ],
+        [
+          62.0,
+          252.0
+        ]
+      ],
+      "text": "XMAS",
+      "confidence": 0.9892193078994751,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.0
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.5
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9665414690971375,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20starlightx.webp": [
+    {
+      "polygon": [
+        [
+          38.5,
+          199.5
+        ],
+        [
+          183.5,
+          199.5
+        ],
+        [
+          183.5,
+          219.5
+        ],
+        [
+          38.5,
+          219.5
+        ]
+      ],
+      "text": "STARLIGHT",
+      "confidence": 0.9933252268367343,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          10.0,
+          228.5
+        ],
+        [
+          137.0,
+          230.0
+        ],
+        [
+          136.5,
+          254.5
+        ],
+        [
+          9.5,
+          252.5
+        ]
+      ],
+      "text": "Princess",
+      "confidence": 0.999723769724369,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          145.5,
+          229.0
+        ],
+        [
+          213.0,
+          229.0
+        ],
+        [
+          213.0,
+          253.0
+        ],
+        [
+          145.5,
+          253.0
+        ]
+      ],
+      "text": "1000",
+      "confidence": 0.9987860321998596,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9757581055164337,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20rainbowrsh.webp": [
+    {
+      "polygon": [
+        [
+          54.5,
+          198.5
+        ],
+        [
+          167.0,
+          199.0
+        ],
+        [
+          167.0,
+          220.0
+        ],
+        [
+          54.5,
+          219.5
+        ]
+      ],
+      "text": "SANTA'S",
+      "confidence": 0.9861718586512974,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          12.0,
+          223.5
+        ],
+        [
+          208.0,
+          223.5
+        ],
+        [
+          208.0,
+          252.0
+        ],
+        [
+          12.0,
+          252.0
+        ]
+      ],
+      "text": "XMAS RUSH",
+      "confidence": 0.9610280990600586,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.970724173954555,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20magicpot.webp": [
+    {
+      "polygon": [
+        [
+          41.5,
+          198.5
+        ],
+        [
+          181.5,
+          198.5
+        ],
+        [
+          181.5,
+          220.0
+        ],
+        [
+          41.5,
+          220.0
+        ]
+      ],
+      "text": "THE MAGIC",
+      "confidence": 0.9600270125601027,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          21.5,
+          224.0
+        ],
+        [
+          200.5,
+          224.0
+        ],
+        [
+          200.5,
+          251.0
+        ],
+        [
+          21.5,
+          251.0
+        ]
+      ],
+      "text": "CAULDRON",
+      "confidence": 0.9919798746705055,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          265.5
+        ],
+        [
+          188.5,
+          266.0
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          280.5
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9618339623723712,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ]
+}

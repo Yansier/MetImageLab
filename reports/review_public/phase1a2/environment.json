@@ -1,0 +1,11 @@
+{
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "python_executable": ".\\.venv\\Scripts\\python.exe",
+  "torch": "2.0.1+cu117",
+  "cuda": "11.7",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce MX450",
+  "ocr_load_seconds": 0.2367468000156805,
+  "lama_load_seconds": 3.154297500033863,
+  "execution": "One process, two serial batches of 20; shared OCR and LaMa instances"
+}

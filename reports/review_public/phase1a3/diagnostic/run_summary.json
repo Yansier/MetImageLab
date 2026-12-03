@@ -1,0 +1,25 @@
+{
+  "images": 20,
+  "runtime_profile": {
+    "scale": 2,
+    "title_start": 0.65,
+    "footer_fraction": 0.11,
+    "min_confidence": 0.78,
+    "min_light_fraction": 0.065,
+    "dilation_at_222px": 2,
+    "max_mask_ratio": 0.25,
+    "repair": "hybrid",
+    "engine": "RapidOCR 1.4.4 bundled PP-OCRv4 detector and recognizer"
+  },
+  "naming": {
+    "auto_named_pending_visual": 17,
+    "needs_review": 3
+  },
+  "repair": {
+    "auto_repaired_pending_visual": 14,
+    "needs_review": 6
+  },
+  "sum_seconds": 39.2173907996621,
+  "median_seconds": 1.2258826500037685,
+  "peak_sampled_rss_mib": 2695.6
+}

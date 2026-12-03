@@ -1,0 +1,35 @@
+{
+  "input_count": 5,
+  "status_counts": {
+    "completed_pending_visual": 5
+  },
+  "ocr_load_seconds": null,
+  "lama_load_seconds": null,
+  "device": "CPU",
+  "batch_seconds_excluding_model_load": 2.9572,
+  "mean_total_seconds": 0.5912,
+  "median_total_seconds": 0.5932,
+  "torch_version": "2.0.1+cu117",
+  "torch_compiled_cuda": "11.7",
+  "torch_cuda_available": true,
+  "gpu_name": "NVIDIA GeForce MX450",
+  "arguments": {
+    "input": ".\\samples",
+    "output": ".\\outputs\\phase1a1\\PP_ZH\\diagnostics\\light_d3_opencv",
+    "report_dir": ".\\reports\\phase1a1\\PP_ZH\\diagnostics\\light_d3_opencv",
+    "engine": "opencv",
+    "model": "models\\big-lama.pt",
+    "device": "auto",
+    "detection_scale": 2.0,
+    "target_bottom_fraction": 0.45,
+    "target_side_margin": 0.0,
+    "preserve_top_fraction": 0.0,
+    "preserve_footer_fraction": 0.11,
+    "dilation": 3,
+    "mask_mode": "light",
+    "max_mask_ratio": 0.25,
+    "baseline_count": 6,
+    "skip_residual_check": true,
+    "overwrite": false
+  }
+}

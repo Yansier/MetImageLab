@@ -11,6 +11,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
+from path_safety import artifact
+
 
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
@@ -63,7 +65,8 @@ def main() -> int:
         for item in checks
     )
     summary = {"passed": passed, "checked_count": len(checks), "checks": checks}
-    (reports / "integrity_check.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")
+    with artifact(reports / "integrity_check.json", overwrite=True, encoding="utf-8") as handle:
+        json.dump(summary, handle, ensure_ascii=False, indent=2)
     print(json.dumps({"passed": passed, "checked_count": len(checks)}, ensure_ascii=False))
     return 0 if passed else 1
 

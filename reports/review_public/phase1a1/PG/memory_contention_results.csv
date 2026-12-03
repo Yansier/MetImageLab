@@ -1,0 +1,29 @@
+﻿filename,sha256,original_width,original_height,original_mode,detection_count,target_detection_count,outside_target_count,protection_conflicts,mask_fallbacks,residual_detection_count,residual_check_seconds,gradient_error_p90,detection_confidence,mask_area_ratio,detection_seconds,baseline_inpaint_seconds,inpaint_seconds,total_seconds,model,device,process_rss_mb,gpu_peak_memory_mb,output_width,output_height,output_format,size_check,outside_mask_changed_pixels,protected_changed_pixels,alpha_changed_pixels,status,review_flags,review_reason,error
+pg117.webp,d9b03dd7a4548bbe274873ed484f23196ada81e1791fd60cd9f8020459389bbe,222,296,RGB,2,1,1,0,0,0,0.0,51.704,unavailable_det_only,0.045806,0.5448212999617681,not_run,0.39901609998196363,1.4453126000007614,LaMa big-lama TorchScript,cuda,868.87,231.3,,,,,,,,failed,,,"ONNXRuntimeError: Traceback (most recent call last):
+  File "".\.venv\Lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py"", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "".\.venv\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py"", line 266, in run
+    return self._sess.run(output_names, input_feed, run_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+"
+pg1655268.webp,db6d7b2a9b68f951e9e92e57979956eb2077fcbfc6bcf4fd6c0a42874afafd4c,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.12094249995425344,,,868.88,not_measured,,,,,,,,failed,,,"ONNXRuntimeError: Traceback (most recent call last):
+  File "".\.venv\Lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py"", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "".\.venv\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py"", line 266, in run
+    return self._sess.run(output_names, input_feed, run_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+"
+pg1879752.webp,67ee784b3ce868f8dcb3e4d671cd73e5b2b910337e819705d8b73130587eb2a0,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.11678240005858243,,,868.89,not_measured,,,,,,,,failed,,,"ONNXRuntimeError: Traceback (most recent call last):
+  File "".\.venv\Lib\site-packages\rapidocr_onnxruntime\utils\infer_engine.py"", line 196, in __call__
+    return self.session.run(self.get_output_names(), input_dict)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "".\.venv\Lib\site-packages\onnxruntime\capi\onnxruntime_inference_collection.py"", line 266, in run
+    return self._sess.run(output_names, input_feed, run_options)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+onnxruntime.capi.onnxruntime_pybind11_state.Fail: [ONNXRuntimeError] : 1 : FAIL : bad allocation
+"
+pg61.webp,def0d53b3cb5e9d19c10a4cee8f1f27dcc293ac161f56963fefc36a041cd233e,222,296,RGB,4,1,3,0,0,0,0.4957528000231832,55.993,unavailable_det_only,0.075542,0.6373635000782087,not_run,0.11469429999124259,1.8348712000297382,LaMa big-lama TorchScript,cuda,867.43,231.3,222,296,PNG,True,0,0,0,completed_pending_visual,,,

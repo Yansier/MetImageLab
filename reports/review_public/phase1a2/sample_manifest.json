@@ -1,0 +1,713 @@
+{
+  "seed": 2026120302,
+  "algorithm": "96 uniform random candidates, then 10 random unique files per complexity quartile",
+  "complexity": "Mean of full-image and title-band absolute Laplacian, measured at 222x296",
+  "source_count": 619,
+  "eligible_count": 547,
+  "excluded_names": [
+    "pgvs10bbrttr.webp",
+    "ppcs3irishcharms.webp",
+    "ppvs1024hotpotw.webp",
+    "ppvs10bbbnz1000.webp",
+    "ppvs10bbkir.webp",
+    "ppvs10bhallbnza.webp",
+    "ppvs10chillihmr.webp",
+    "ppvs10dyndigd.webp",
+    "ppvs10fireice.webp",
+    "ppvs10gbseries.webp",
+    "ppvs10luckcharm.webp",
+    "ppvs10returndead.webp",
+    "ppvs10starpirate.webp",
+    "ppvs10wildtut.webp",
+    "ppvs15fairytale.webp",
+    "ppvs1ball.webp",
+    "ppvs20asgard.webp",
+    "ppvs20bigmass.webp",
+    "ppvs20cbrhst.webp",
+    "ppvs20clustcol.webp",
+    "ppvs20dhcluster2.webp",
+    "ppvs20egypttrs.webp",
+    "ppvs20fh.webp",
+    "ppvs20fruitsw.webp",
+    "ppvs20goldclust.webp",
+    "ppvs20hotzone.webp",
+    "ppvs20lampinf.webp",
+    "ppvs20loksriches.webp",
+    "ppvs20mesmult.webp",
+    "ppvs20mparty.webp",
+    "ppvs20octobeer.webp",
+    "ppvs20payanyvol.webp",
+    "ppvs20powerwild.webp",
+    "ppvs20rhinoluxe.webp",
+    "ppvs20shmnarise.webp",
+    "ppvs20starlight.webp",
+    "ppvs20sugarrush.webp",
+    "ppvs20swordofares.webp",
+    "ppvs20ultim5.webp",
+    "ppvs20wraanu.webp",
+    "ppvs243empcaishen.webp",
+    "ppvs243nudge4gold.webp",
+    "ppvs25btygold.webp",
+    "ppvs25dwarves_new.webp",
+    "ppvs25jokerking.webp",
+    "ppvs25newyear.webp",
+    "ppvs25safari.webp",
+    "ppvs25vegas.webp",
+    "ppvs4096mystery.webp",
+    "ppvs40hotburnx.webp",
+    "ppvs40sh.webp",
+    "ppvs50chinesecharms.webp",
+    "ppvs50kingkong.webp",
+    "ppvs5balidragon.webp",
+    "ppvs5joker.webp",
+    "ppvs5super7.webp",
+    "ppvs7776secrets.webp",
+    "ppvs9madmonkey.webp",
+    "ppvswaysargonts.webp",
+    "ppvswaysbibebarn.webp",
+    "ppvswayscashsurg.webp",
+    "ppvswayscyclop.webp",
+    "ppvswaysfirest3.webp",
+    "ppvswaysgoldcol.webp",
+    "ppvswaysladythf.webp",
+    "ppvswaysmahwblck.webp",
+    "ppvswaysmorient.webp",
+    "ppvswaysraghex.webp",
+    "ppvswayssanator.webp",
+    "ppvswaystrpgug.webp",
+    "ppvswayswildeq.webp",
+    "ppvswayszombcarn.webp"
+  ],
+  "random_pool": [
+    {
+      "filename": "ppvs20fruitparty.webp",
+      "complexity_score": 12.9761
+    },
+    {
+      "filename": "ppvs20fortbon.webp",
+      "complexity_score": 15.4821
+    },
+    {
+      "filename": "ppvs20superx.webp",
+      "complexity_score": 15.5153
+    },
+    {
+      "filename": "ppvs243queenie.webp",
+      "complexity_score": 15.5728
+    },
+    {
+      "filename": "ppvs4096robber.webp",
+      "complexity_score": 15.8222
+    },
+    {
+      "filename": "ppvs25wolfgold.webp",
+      "complexity_score": 16.3483
+    },
+    {
+      "filename": "ppvs25wildies.webp",
+      "complexity_score": 17.0185
+    },
+    {
+      "filename": "ppvs10luckfort.webp",
+      "complexity_score": 17.0853
+    },
+    {
+      "filename": "ppvs10jnmntzma.webp",
+      "complexity_score": 17.1415
+    },
+    {
+      "filename": "ppvs20popbottles.webp",
+      "complexity_score": 17.1873
+    },
+    {
+      "filename": "ppvs25pandagold.webp",
+      "complexity_score": 17.2942
+    },
+    {
+      "filename": "ppvs20bonzgold.webp",
+      "complexity_score": 17.5587
+    },
+    {
+      "filename": "ppvs20sugrushss.webp",
+      "complexity_score": 17.9459
+    },
+    {
+      "filename": "ppvs20santawonder.webp",
+      "complexity_score": 18.1526
+    },
+    {
+      "filename": "ppvs20pbonanza.webp",
+      "complexity_score": 18.367
+    },
+    {
+      "filename": "ppvs10mmm.webp",
+      "complexity_score": 18.4838
+    },
+    {
+      "filename": "ppvs9hotroll.webp",
+      "complexity_score": 19.1335
+    },
+    {
+      "filename": "ppvs20candybltz2.webp",
+      "complexity_score": 19.4711
+    },
+    {
+      "filename": "ppvs243dancingpar.webp",
+      "complexity_score": 19.5358
+    },
+    {
+      "filename": "ppvs20jhunter.webp",
+      "complexity_score": 19.6373
+    },
+    {
+      "filename": "ppvs25sleepdrag.webp",
+      "complexity_score": 19.6572
+    },
+    {
+      "filename": "ppvs10trail.webp",
+      "complexity_score": 19.7151
+    },
+    {
+      "filename": "ppvs20amuleteg.webp",
+      "complexity_score": 19.9367
+    },
+    {
+      "filename": "ppvs20honey.webp",
+      "complexity_score": 20.0055
+    },
+    {
+      "filename": "ppvs25bkofkngdm.webp",
+      "complexity_score": 20.1367
+    },
+    {
+      "filename": "ppvs20midas.webp",
+      "complexity_score": 20.5936
+    },
+    {
+      "filename": "ppvs25holiday.webp",
+      "complexity_score": 20.6572
+    },
+    {
+      "filename": "ppvswayscashconv.webp",
+      "complexity_score": 20.7267
+    },
+    {
+      "filename": "ppvswaysdogs.webp",
+      "complexity_score": 20.8767
+    },
+    {
+      "filename": "ppvs20maskgame.webp",
+      "complexity_score": 20.8996
+    },
+    {
+      "filename": "ppvswaysfrbugs.webp",
+      "complexity_score": 21.1943
+    },
+    {
+      "filename": "ppvs10fisheye.webp",
+      "complexity_score": 21.404
+    },
+    {
+      "filename": "ppvs20mkrush.webp",
+      "complexity_score": 21.6602
+    },
+    {
+      "filename": "ppvs20rockvegas.webp",
+      "complexity_score": 21.677
+    },
+    {
+      "filename": "ppvs40wildrun.webp",
+      "complexity_score": 21.7298
+    },
+    {
+      "filename": "ppvs20santa.webp",
+      "complexity_score": 21.8304
+    },
+    {
+      "filename": "ppvs10cowgold.webp",
+      "complexity_score": 21.9257
+    },
+    {
+      "filename": "ppvs20kraken2.webp",
+      "complexity_score": 22.1723
+    },
+    {
+      "filename": "ppvs25hotfiesta.webp",
+      "complexity_score": 22.7623
+    },
+    {
+      "filename": "ppvs12tropicana.webp",
+      "complexity_score": 22.794
+    },
+    {
+      "filename": "ppvs20chicken.webp",
+      "complexity_score": 23.2371
+    },
+    {
+      "filename": "ppvswaysmonkey.webp",
+      "complexity_score": 23.4954
+    },
+    {
+      "filename": "ppvs25davinci.webp",
+      "complexity_score": 23.731
+    },
+    {
+      "filename": "ppvs5supergummy.webp",
+      "complexity_score": 23.8063
+    },
+    {
+      "filename": "ppvs20dhousehm.webp",
+      "complexity_score": 24.0626
+    },
+    {
+      "filename": "ppvs20wwgcluster.webp",
+      "complexity_score": 24.276
+    },
+    {
+      "filename": "ppvswaysrocktrls.webp",
+      "complexity_score": 24.2984
+    },
+    {
+      "filename": "ppvswaysfirewmw.webp",
+      "complexity_score": 24.5109
+    },
+    {
+      "filename": "ppvs20sh.webp",
+      "complexity_score": 24.5633
+    },
+    {
+      "filename": "ppvs20hstgldngt.webp",
+      "complexity_score": 24.8474
+    },
+    {
+      "filename": "ppvs20supermania.webp",
+      "complexity_score": 25.1379
+    },
+    {
+      "filename": "ppvs20sugarnudge.webp",
+      "complexity_score": 25.2123
+    },
+    {
+      "filename": "ppvs40voodoo.webp",
+      "complexity_score": 25.4944
+    },
+    {
+      "filename": "ppvs10bbbrlact.webp",
+      "complexity_score": 25.754
+    },
+    {
+      "filename": "ppvs50safariking.webp",
+      "complexity_score": 25.814
+    },
+    {
+      "filename": "ppvs20muertos.webp",
+      "complexity_score": 26.1585
+    },
+    {
+      "filename": "ppvs10santasl.webp",
+      "complexity_score": 26.4707
+    },
+    {
+      "filename": "ppvs20candyia.webp",
+      "complexity_score": 26.5649
+    },
+    {
+      "filename": "ppvs20jjjack.webp",
+      "complexity_score": 26.8096
+    },
+    {
+      "filename": "ppvs20gtsofhades.webp",
+      "complexity_score": 26.843
+    },
+    {
+      "filename": "ppvs10fonzofff.webp",
+      "complexity_score": 26.8783
+    },
+    {
+      "filename": "ppvs10noodles.webp",
+      "complexity_score": 26.9683
+    },
+    {
+      "filename": "ppvs117649starz.webp",
+      "complexity_score": 26.9929
+    },
+    {
+      "filename": "ppvs20wildpix.webp",
+      "complexity_score": 27.4361
+    },
+    {
+      "filename": "ppvswaysbewaretd.webp",
+      "complexity_score": 27.4478
+    },
+    {
+      "filename": "ppvswaysbufking.webp",
+      "complexity_score": 27.5939
+    },
+    {
+      "filename": "ppvs20tweethouse.webp",
+      "complexity_score": 27.709
+    },
+    {
+      "filename": "ppvswayscryscav.webp",
+      "complexity_score": 27.8468
+    },
+    {
+      "filename": "ppvs243lionsgold.webp",
+      "complexity_score": 28.11
+    },
+    {
+      "filename": "ppvswaysrsm.webp",
+      "complexity_score": 28.4677
+    },
+    {
+      "filename": "ppvs20mtreasure.webp",
+      "complexity_score": 28.5963
+    },
+    {
+      "filename": "ppvs5jokjewhs.webp",
+      "complexity_score": 28.7397
+    },
+    {
+      "filename": "ppvs20doghousemh.webp",
+      "complexity_score": 29.012
+    },
+    {
+      "filename": "ppvswaystut.webp",
+      "complexity_score": 29.1436
+    },
+    {
+      "filename": "ppvs20splmystery.webp",
+      "complexity_score": 29.1939
+    },
+    {
+      "filename": "ppvs20mmdtres.webp",
+      "complexity_score": 29.5176
+    },
+    {
+      "filename": "ppvswayscharms.webp",
+      "complexity_score": 29.5925
+    },
+    {
+      "filename": "ppvs10vampwolf.webp",
+      "complexity_score": 29.7207
+    },
+    {
+      "filename": "ppcs5triple8gold.webp",
+      "complexity_score": 29.7856
+    },
+    {
+      "filename": "ppvs12scode.webp",
+      "complexity_score": 29.9984
+    },
+    {
+      "filename": "ppvs10cenrlgdevl.webp",
+      "complexity_score": 30.2641
+    },
+    {
+      "filename": "ppvs20olympgcl.webp",
+      "complexity_score": 30.6443
+    },
+    {
+      "filename": "ppvs20procountxm.webp",
+      "complexity_score": 30.8383
+    },
+    {
+      "filename": "ppvs20bchprty.webp",
+      "complexity_score": 30.8712
+    },
+    {
+      "filename": "ppvswayssndzaslm.webp",
+      "complexity_score": 31.0003
+    },
+    {
+      "filename": "ppvs10bbextreme.webp",
+      "complexity_score": 31.4297
+    },
+    {
+      "filename": "ppvswaysbbhas.webp",
+      "complexity_score": 31.8958
+    },
+    {
+      "filename": "pgvs10booklight.webp",
+      "complexity_score": 32.4368
+    },
+    {
+      "filename": "ppvs25pyramid.webp",
+      "complexity_score": 32.9674
+    },
+    {
+      "filename": "ppvswaysrabbits.webp",
+      "complexity_score": 33.4082
+    },
+    {
+      "filename": "ppvs10sleepdud.webp",
+      "complexity_score": 33.6106
+    },
+    {
+      "filename": "ppvs5aztecgems.webp",
+      "complexity_score": 36.2898
+    },
+    {
+      "filename": "ppvs25kingdoms.webp",
+      "complexity_score": 36.4629
+    },
+    {
+      "filename": "ppvs40pirgold.webp",
+      "complexity_score": 37.1916
+    },
+    {
+      "filename": "pgvsways5lions2.webp",
+      "complexity_score": 43.8345
+    },
+    {
+      "filename": "ppvswaysmrcursc.webp",
+      "complexity_score": 45.3017
+    }
+  ],
+  "batches": {
+    "batch_01": [
+      {
+        "filename": "ppvs20candybltz2.webp",
+        "sha256": "895e0b6f1dd1627cedaadcf7139dc0f887260542053c6ddb9a3bc9c1481b1ffc",
+        "complexity_quartile": 1,
+        "complexity_score": 19.4711
+      },
+      {
+        "filename": "ppvs20santawonder.webp",
+        "sha256": "551414c73317576251ce49c75215c989351afcef73adbd67e4d1b12ef6372030",
+        "complexity_quartile": 1,
+        "complexity_score": 18.1526
+      },
+      {
+        "filename": "ppvs10jnmntzma.webp",
+        "sha256": "b4acd3fb9a32df98bcc0c8cede120ef875543d0577cd6ec5c289e9f12814d4ad",
+        "complexity_quartile": 1,
+        "complexity_score": 17.1415
+      },
+      {
+        "filename": "ppvs25pandagold.webp",
+        "sha256": "61f171eac497947ce6879d9860d602270e3087cdccb55a779d0b3a2ae40e46e6",
+        "complexity_quartile": 1,
+        "complexity_score": 17.2942
+      },
+      {
+        "filename": "ppvs25sleepdrag.webp",
+        "sha256": "f58e7a3c1d66b8a6891522d7f404bfbef7a701f519e63beaf283352109e3fe2d",
+        "complexity_quartile": 1,
+        "complexity_score": 19.6572
+      },
+      {
+        "filename": "ppvs5supergummy.webp",
+        "sha256": "71ec72c0afae73d30036d14e963d9f60f79fb62b494f0a22bd9753ad7bedb6c9",
+        "complexity_quartile": 2,
+        "complexity_score": 23.8063
+      },
+      {
+        "filename": "ppvs25holiday.webp",
+        "sha256": "612d10668ef89266e6e0b28078b0184083720b7177f014a62b7814202c4ffa9b",
+        "complexity_quartile": 2,
+        "complexity_score": 20.6572
+      },
+      {
+        "filename": "ppvs12tropicana.webp",
+        "sha256": "70b87c292e98571011faa5ffde5230baa3695afdc69a6d415cea455e199ba8c1",
+        "complexity_quartile": 2,
+        "complexity_score": 22.794
+      },
+      {
+        "filename": "ppvs20wwgcluster.webp",
+        "sha256": "70961a4e6b210ba88656d2883f56a0a4f041ba240cf9c9d11378700d72e66a60",
+        "complexity_quartile": 2,
+        "complexity_score": 24.276
+      },
+      {
+        "filename": "ppvs20santa.webp",
+        "sha256": "200a6c3fd03b1b4845046f2b89dc8c66ec9454d0421f004606c4f0fbb1d61522",
+        "complexity_quartile": 2,
+        "complexity_score": 21.8304
+      },
+      {
+        "filename": "ppvs10bbbrlact.webp",
+        "sha256": "f141c0c90af3b18845a028610be3a435037311ce0742ed9ebdebd24c912d12ba",
+        "complexity_quartile": 3,
+        "complexity_score": 25.754
+      },
+      {
+        "filename": "ppvswayscryscav.webp",
+        "sha256": "e342e81ccd09726840fb16f4b897507ff309430cf35bfb1b44dc1880f3e67d30",
+        "complexity_quartile": 3,
+        "complexity_score": 27.8468
+      },
+      {
+        "filename": "ppvs50safariking.webp",
+        "sha256": "472481992b2406e1865ffd82568e1487cdf9c7859daff22cf9b874c57aa462d3",
+        "complexity_quartile": 3,
+        "complexity_score": 25.814
+      },
+      {
+        "filename": "ppvs20sugarnudge.webp",
+        "sha256": "c899bbf541328d1c162fdf1481638a1c88432e7188a25dedb6973894028680d5",
+        "complexity_quartile": 3,
+        "complexity_score": 25.2123
+      },
+      {
+        "filename": "ppvs20supermania.webp",
+        "sha256": "19d55e71078b99ec3442e5bed34d4899e7c9273f6528f9ad5341f63aca96b419",
+        "complexity_quartile": 3,
+        "complexity_score": 25.1379
+      },
+      {
+        "filename": "ppvs20procountxm.webp",
+        "sha256": "dd9cce23637d5af70b191441cc65d2e47077489d4511af16d1f0b985b60e6a93",
+        "complexity_quartile": 4,
+        "complexity_score": 30.8383
+      },
+      {
+        "filename": "ppvs25pyramid.webp",
+        "sha256": "26109fd284a4959c43d67bb071f27aaef9d2dacc16f82b7ea7b23a9427dc58d5",
+        "complexity_quartile": 4,
+        "complexity_score": 32.9674
+      },
+      {
+        "filename": "pgvsways5lions2.webp",
+        "sha256": "b42f7cfb3d1fc4add5392bdee11d231e9a9835b649d46cff5d63b2fa451eb9af",
+        "complexity_quartile": 4,
+        "complexity_score": 43.8345
+      },
+      {
+        "filename": "ppvs20splmystery.webp",
+        "sha256": "70a8317894e538dc9073ece17e889d5dddff92a7005a933fdaadfa53e26b072b",
+        "complexity_quartile": 4,
+        "complexity_score": 29.1939
+      },
+      {
+        "filename": "ppvswaysrabbits.webp",
+        "sha256": "2ad3e1df3a6113db7da50f8bfd1d4b5c541d7b74d2c64aea705eaff05ed6880d",
+        "complexity_quartile": 4,
+        "complexity_score": 33.4082
+      }
+    ],
+    "batch_02": [
+      {
+        "filename": "ppvs9hotroll.webp",
+        "sha256": "9348b4fb133fb6b0fcb26edc6f2b2b239d519a793797053a17c07f02a44a87c4",
+        "complexity_quartile": 1,
+        "complexity_score": 19.1335
+      },
+      {
+        "filename": "ppvs20sugrushss.webp",
+        "sha256": "ad178b7e3a6ce6e376019f586de0a697febc4587c449c132ac612e31c6d77354",
+        "complexity_quartile": 1,
+        "complexity_score": 17.9459
+      },
+      {
+        "filename": "ppvs20superx.webp",
+        "sha256": "4a9a5a114dc6870fe8b02c5b468c19b36d495a5fd67a74e68cac1c2136f20cdc",
+        "complexity_quartile": 1,
+        "complexity_score": 15.5153
+      },
+      {
+        "filename": "ppvs20popbottles.webp",
+        "sha256": "b4075a704424fe167206588ab8fa494a3672056605ba1f803435a1a7c01c90c0",
+        "complexity_quartile": 1,
+        "complexity_score": 17.1873
+      },
+      {
+        "filename": "ppvs243queenie.webp",
+        "sha256": "2bc22efaba903e0dcb4e4e8bbe2320a304e551d252752f94d4ce33d38e0a5fda",
+        "complexity_quartile": 1,
+        "complexity_score": 15.5728
+      },
+      {
+        "filename": "ppvs20rockvegas.webp",
+        "sha256": "61fce46ffc424168d1a4e9fa48c4fc727db11bf8de0a48c47e05e1817e2e4fe1",
+        "complexity_quartile": 2,
+        "complexity_score": 21.677
+      },
+      {
+        "filename": "ppvswaysmonkey.webp",
+        "sha256": "ac71e80fa05cecc09ca49043250999c5caffb5729991d6d3c34afe28ac18e942",
+        "complexity_quartile": 2,
+        "complexity_score": 23.4954
+      },
+      {
+        "filename": "ppvs10fisheye.webp",
+        "sha256": "36d845983cd94027696e11a59e6a14361b1009bc8db87b6ee9cb9ce337753fd3",
+        "complexity_quartile": 2,
+        "complexity_score": 21.404
+      },
+      {
+        "filename": "ppvswaysdogs.webp",
+        "sha256": "20bc97531fcba109a0b52b92d5edeca73371dd3d02867f372d99a1f122a8f756",
+        "complexity_quartile": 2,
+        "complexity_score": 20.8767
+      },
+      {
+        "filename": "ppvs40wildrun.webp",
+        "sha256": "fbdcfe6c6ce052278eccb703a3f6b606418b35257824c8645ee2303196dd55cc",
+        "complexity_quartile": 2,
+        "complexity_score": 21.7298
+      },
+      {
+        "filename": "ppvs10noodles.webp",
+        "sha256": "ed1b01143f7aa194ee565e2cc49bc7835698527f5bdb800d24373f472a345041",
+        "complexity_quartile": 3,
+        "complexity_score": 26.9683
+      },
+      {
+        "filename": "ppvs20hstgldngt.webp",
+        "sha256": "5cad6697ef3354d70c2bcfcb3bd4aad349963cbcdadfc2e1affd448d9dd97187",
+        "complexity_quartile": 3,
+        "complexity_score": 24.8474
+      },
+      {
+        "filename": "ppvs20sh.webp",
+        "sha256": "b5a1857f82d79586ef6fd2266fe97a3d799266f87bb9e5056687c079966a36b8",
+        "complexity_quartile": 3,
+        "complexity_score": 24.5633
+      },
+      {
+        "filename": "ppvs20mtreasure.webp",
+        "sha256": "3c0a61d58bc13ebf8f5699f9b4b31ca92dc7c225dafe306c83ae4913d82572c7",
+        "complexity_quartile": 3,
+        "complexity_score": 28.5963
+      },
+      {
+        "filename": "ppvs20candyia.webp",
+        "sha256": "83dab6dcc05329f8addf1093249bab0a232db7395a43d468ed47c1e4373480dc",
+        "complexity_quartile": 3,
+        "complexity_score": 26.5649
+      },
+      {
+        "filename": "ppcs5triple8gold.webp",
+        "sha256": "96264098a3ac6399d475997299e3c128a0a03d4f302f69e3d40661e26033ec9a",
+        "complexity_quartile": 4,
+        "complexity_score": 29.7856
+      },
+      {
+        "filename": "ppvs10cenrlgdevl.webp",
+        "sha256": "454cd19a04137b157d089bacbc3de34ddcc5e1063b7ce6e594b05e0c996df94d",
+        "complexity_quartile": 4,
+        "complexity_score": 30.2641
+      },
+      {
+        "filename": "ppvs40pirgold.webp",
+        "sha256": "80a01102576a53a2d098bc3c0253a7ae8a27edee7ccb6bbd2fc19cdf3b5e0216",
+        "complexity_quartile": 4,
+        "complexity_score": 37.1916
+      },
+      {
+        "filename": "ppvswayscharms.webp",
+        "sha256": "711405c3c192afc181a7aac4bdf967b3b0f65350469d61a534ddae3f1ace8710",
+        "complexity_quartile": 4,
+        "complexity_score": 29.5925
+      },
+      {
+        "filename": "ppvswaysbbhas.webp",
+        "sha256": "9a5db3cdfc222e6815aca7bc19878d718dea0cc645f025a9c4f026469efdaca0",
+        "complexity_quartile": 4,
+        "complexity_score": 31.8958
+      }
+    ]
+  }
+}

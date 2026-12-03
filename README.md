@@ -2,6 +2,31 @@
 
 本目录是游戏封面文字检测、自动遮罩及局部修复的小样本技术验证。程序只接受最多 20 张项目内样本，避免误把原素材目录当成全量批处理输入。
 
+## Phase 1A 阶段审查
+
+GitHub 提供代码、测试与脱敏报告。测试样本、模型和视觉材料保存在本地，视觉材料的入口见本地验收包根目录的 `REVIEW_INDEX.md`。
+
+- [Phase 1A.1 跨素材验证](reports/review_public/phase1a1/phase1a1-report.md)
+- [Phase 1A.2 PP 独立验证](reports/review_public/phase1a2/phase1a2-report.md)
+- [Phase 1A.3 英文标题与无损 WebP](reports/review_public/phase1a3/phase1a3-report.md)
+- [同步前自动化测试](reports/review_public/automation-tests.md)
+
+在已配置英文和中文素材目录的本地环境，可用 `phase1a3.py diagnostic` 运行小样本英文诊断。独立验证读取已冻结的 PP 配置，运行 `phase1a3.py independent` 后可用 `phase1a3.py verify` 复核。各命令写入独立阶段目录并拒绝覆盖已有产物。
+
+## Phase 1A.1 本地实验
+
+新版 CLI 的默认输出是 `outputs/phase1a1/PP_ZH` 与 `reports/phase1a1/PP_ZH`。下方 Phase 1A 命令是历史记录。
+
+```powershell
+.\.venv\Scripts\python.exe .\phase1a.py --input .\samples --output .\outputs\phase1a1\PP_ZH --report-dir .\reports\phase1a1\PP_ZH --engine hybrid --mask-mode light --dilation 2
+.\.venv\Scripts\python.exe .\experiment_phase1a1.py cross
+.\.venv\Scripts\python.exe .\experiment_phase1a1.py compare
+.\.venv\Scripts\python.exe .\experiment_phase1a1.py verify
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+`cross` 使用已准备的四组本地副本并分组生成结果。若需复现采样，在原始素材目录可用且实验目标为空时，依次运行 `inventory_phase1a1.py` 和 `experiment_phase1a1.py prepare`。原始素材只读。请按顺序执行各组，避免多个模型进程争用内存。已有文件默认拒绝覆盖。
+
 ## 已验证环境
 
 - Windows x64，Python 3.11.9 独立环境

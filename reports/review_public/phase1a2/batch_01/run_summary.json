@@ -1,0 +1,15 @@
+{
+  "input_count": 20,
+  "status_counts": {
+    "completed_pending_visual": 20
+  },
+  "model_counts": {
+    "LaMa big-lama TorchScript": 20
+  },
+  "wall_seconds": 32.49901000002865,
+  "mean_seconds": 1.6247215700044761,
+  "median_seconds": 0.9597295000567101,
+  "process_cpu_seconds": 70.609375,
+  "max_sampled_rss_mib": 2836.41,
+  "max_torch_allocated_vram_mib": 231.3
+}

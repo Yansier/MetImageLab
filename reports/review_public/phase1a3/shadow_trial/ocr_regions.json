@@ -1,0 +1,360 @@
+{
+  "PRAGMATICPLAY/ppvs20bl.webp": [
+    {
+      "polygon": [
+        [
+          19.5,
+          221.5
+        ],
+        [
+          203.5,
+          222.0
+        ],
+        [
+          203.5,
+          250.0
+        ],
+        [
+          19.5,
+          249.5
+        ]
+      ],
+      "text": "BUSY BEES",
+      "confidence": 0.9425955480999417,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9605044211660113,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs25goldpartya.webp": [
+    {
+      "polygon": [
+        [
+          19.0,
+          198.0
+        ],
+        [
+          203.5,
+          198.5
+        ],
+        [
+          203.5,
+          220.5
+        ],
+        [
+          18.5,
+          220.0
+        ]
+      ],
+      "text": "GOLD PARTY 2",
+      "confidence": 0.9082090804974238,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          8.0,
+          227.5
+        ],
+        [
+          214.0,
+          227.5
+        ],
+        [
+          214.0,
+          251.0
+        ],
+        [
+          8.0,
+          251.0
+        ]
+      ],
+      "text": "AFTERHOURS",
+      "confidence": 0.9913355767726898,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.0
+        ],
+        [
+          188.5,
+          266.0
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATICPLAY",
+      "confidence": 0.9863832684663626,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvswaysdogs.webp": [
+    {
+      "polygon": [
+        [
+          9.0,
+          198.5
+        ],
+        [
+          213.5,
+          198.5
+        ],
+        [
+          213.5,
+          220.5
+        ],
+        [
+          9.0,
+          220.5
+        ]
+      ],
+      "text": "THE DOG HOUSE",
+      "confidence": 0.9527965371425335,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          25.5,
+          229.5
+        ],
+        [
+          196.0,
+          229.5
+        ],
+        [
+          196.0,
+          252.5
+        ],
+        [
+          25.5,
+          252.5
+        ]
+      ],
+      "text": "MEGAWAYS",
+      "confidence": 0.9938192740082741,
+      "role": "ambiguous_feature_label",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9691277827535357,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppcs5triple8gold.webp": [
+    {
+      "polygon": [
+        [
+          28.0,
+          68.5
+        ],
+        [
+          69.5,
+          68.5
+        ],
+        [
+          69.5,
+          116.5
+        ],
+        [
+          28.0,
+          116.5
+        ]
+      ],
+      "text": "8",
+      "confidence": 0.9980596899986267,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          90.0,
+          67.0
+        ],
+        [
+          147.5,
+          67.0
+        ],
+        [
+          147.5,
+          117.5
+        ],
+        [
+          90.0,
+          117.5
+        ]
+      ],
+      "text": "8",
+      "confidence": 0.9747085571289062,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          157.0,
+          73.0
+        ],
+        [
+          188.0,
+          73.0
+        ],
+        [
+          188.0,
+          109.0
+        ],
+        [
+          157.0,
+          109.0
+        ]
+      ],
+      "text": "8",
+      "confidence": 0.5608885884284973,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          7.0,
+          131.5
+        ],
+        [
+          204.0,
+          134.0
+        ],
+        [
+          203.0,
+          199.0
+        ],
+        [
+          6.5,
+          196.5
+        ]
+      ],
+      "text": "GOLD",
+      "confidence": 0.9850414544343948,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          31.0,
+          221.0
+        ],
+        [
+          189.0,
+          221.0
+        ],
+        [
+          189.0,
+          250.0
+        ],
+        [
+          31.0,
+          250.0
+        ]
+      ],
+      "text": "888 G0LD",
+      "confidence": 0.9798894226551056,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.0,
+          266.0
+        ],
+        [
+          188.5,
+          266.0
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.0,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9746848046779633,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ]
+}

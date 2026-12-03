@@ -1,0 +1,41 @@
+﻿stage,group,filename,visible_title,naming,repair,note
+diagnostic,9GAME,pt180101.webp,HEAVENLY LOVE,correct,needs_refinement,粉底仍可辨认下行 LOVE 阴影
+diagnostic,9GAME,pt180906.webp,DISCO FRUITS 2,correct,needs_refinement,独立白色标题被遮罩但紫色区域有宽阴影
+diagnostic,9GAME,pt210702.webp,MOUNT BROMO,correct,candidate,橙色渐变基本连续且可辨标题去除
+diagnostic,9GAME,pt24121001.webp,DDAKJI,correct,candidate,衣物和街景清晰且标题区过渡自然
+diagnostic,CQ9,cq9108.webp,JUMP HIGHER MOBILE,correct,needs_refinement,橙色区保留 MOBILE 的暗影
+diagnostic,CQ9,cq9182.webp,THOR 2,wrong,needs_refinement,识别成 TH0R2 且蓝色区有可辨残影
+diagnostic,CQ9,cq9229.webp,NIGHT CITY,correct,needs_refinement,首行与保留艺术字相交导致 NIGHT 残留
+diagnostic,CQ9,cq964.webp,ZEUS,correct,needs_refinement,黄色区仍有深色 ZEUS 轮廓且旁侧 HOT 保留
+diagnostic,JDB,jdb14016.webp,KINGSMAN,correct,needs_refinement,紫色区域仍可辨认 KINGSMAN
+diagnostic,JDB,jdb8003.webp,WINNING MASK,correct,needs_refinement,白字叠加金色艺术字且遮罩冲突和重复字形明显
+diagnostic,JDB,jdb14097.webp,FISHIN' FEVER X-HUGE,scope_review,needs_refinement,X-HUGE 保留且第一行暗影和水面模糊尚待审核
+diagnostic,JDB,jdb14103.webp,VOYAGE OF CRYO GUNNER X-LOCK,scope_review,needs_refinement,混排整行保留且衣物修复区有纹理变化
+diagnostic,PG,pg65.webp,MAHJONG WAYS,correct,candidate,两行标题合并正确且桌面图形和 PGSOFT 保留
+diagnostic,PG,pg1929177.webp,KRAKEN'S GOLD RUSH,correct,candidate,火焰渐变衔接基本自然且无明显可辨字形
+diagnostic,PG,pg1935269.webp,DINER FRENZY SPINS,correct,needs_refinement,衣襟和 SPINS 暗影仍有明显修补痕迹
+diagnostic,PG,pg1312883.webp,PROSPERITY FORTUNE TREE,correct,candidate,草地延续自然且标题不可辨认
+diagnostic,PRAGMATICPLAY,ppvs20bl.webp,BUSY BEES,correct,needs_refinement,绿底有可辨标题暗影
+diagnostic,PRAGMATICPLAY,ppvs25goldpartya.webp,GOLD PARTY 2 AFTER HOURS,correct,needs_refinement,上下行边缘和绿色阴影仍明显
+diagnostic,PRAGMATICPLAY,ppvswaysdogs.webp,THE DOG HOUSE MEGAWAYS,scope_review,needs_refinement,MEGAWAYS 保留且上行有残影
+diagnostic,PRAGMATICPLAY,ppcs5triple8gold.webp,888 GOLD,wrong,candidate,嵌图 888 GOLD 与 TM 保留但独立标题 OCR 把 O 读成 0
+independent,PRAGMATICPLAY,ppvs20ninjapower.webp,POWER OF NINJA,correct,candidate,前景衣物过渡连续且标题消失
+independent,PRAGMATICPLAY,ppvs50dmdcascade.webp,DIAMOND CASCADE,correct,needs_refinement,橙色区产生新的圆形斑纹
+independent,PRAGMATICPLAY,ppvs20lvlup.webp,PUB KINGS,correct,needs_refinement,底部出现明显的橙色前景突块
+independent,PRAGMATICPLAY,ppvs5ultrab.webp,ULTRA BURN,correct,candidate,火焰过渡自然且嵌图 777 保留
+independent,PRAGMATICPLAY,ppvswaystimber.webp,TIMBER STACKS,correct,candidate,狼胸与蓝色渐变总体连续
+independent,PRAGMATICPLAY,ppvs15godsofwar.webp,ZEUS VS HADES GODS OF WAR,correct,candidate,手部和衣摆区域过渡可接受且两行标题去除
+independent,PRAGMATICPLAY,ppvs10egyptcls.webp,ANCIENT EGYPT CLASSIC,correct,candidate,服装光泽和蓝色底纹连续
+independent,PRAGMATICPLAY,ppvs20sugrushss.webp,SUGAR RUSH SUPER SCATTER,correct,needs_refinement,粉色棉花糖上残有亮点和横向色带；SUPER SCATTER 是本图同版式标题下行
+independent,PRAGMATICPLAY,ppvs20shmnarise.webp,GATES OF PYROTH,correct,candidate,红色底纹和岩浆图案总体连续
+independent,PRAGMATICPLAY,ppvs25wildies.webp,WILDIES,correct,candidate,建筑轮廓在原尺寸下仍明显连续
+independent,PRAGMATICPLAY,ppvs20earthquake.webp,CYCLOPS SMASH,correct,needs_refinement,腹部新出现突兀白色三角结构
+independent,PRAGMATICPLAY,ppvs10firestrike2.webp,FIRE STRIKE 2,correct,needs_refinement,橙色区叠有暗轮廓且与嵌入画面的艺术字难分
+independent,PRAGMATICPLAY,ppvs243discolady.webp,DISCO LADY,correct,candidate,服装边缘与腰部光晕过渡自然
+independent,PRAGMATICPLAY,ppvs20clustwild.webp,STICKY BEES,correct,candidate,蜂身和草地渐变自然
+independent,PRAGMATICPLAY,ppvs20amuleteg.webp,FORTUNE OF GIZA,correct,candidate,衣饰向橙色渐变衔接自然
+independent,PRAGMATICPLAY,ppvs20olympgate.webp,GATES OF OLYMPUS,correct,needs_refinement,紫色底部新增明显雾状横带和暗痕
+independent,PRAGMATICPLAY,ppvs20sbxmas.webp,SWEET BONANZA XMAS,correct,candidate,蓝色区颗粒边界轻微且无明显可辨残影
+independent,PRAGMATICPLAY,ppvs20starlightx.webp,STARLIGHT PRINCESS 1000,correct,candidate,主体衣饰与蓝色过渡可接受且数字保留在名称中
+independent,PRAGMATICPLAY,ppvs20rainbowrsh.webp,SANTA'S XMAS RUSH,correct,candidate,腰带和毛边衔接自然且标题不可辨
+independent,PRAGMATICPLAY,ppvs20magicpot.webp,THE MAGIC CAULDRON,correct,needs_refinement,紫底下行轮廓仍有可见暗影

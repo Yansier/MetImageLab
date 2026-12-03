@@ -1,0 +1,21 @@
+{
+  "copied_from": "reports/phase1a1/PP_ZH/run_summary.json",
+  "arguments": {
+    "engine": "hybrid",
+    "model": "models\\big-lama.pt",
+    "device": "auto",
+    "detection_scale": 2.0,
+    "target_bottom_fraction": 0.45,
+    "target_side_margin": 0.0,
+    "preserve_top_fraction": 0.0,
+    "preserve_footer_fraction": 0.11,
+    "dilation": 2,
+    "mask_mode": "light",
+    "max_mask_ratio": 0.25,
+    "baseline_count": 6,
+    "skip_residual_check": false
+  },
+  "overwrite": false,
+  "sha256_core": "7cb15a5dcfe9c960da992c446e4ea88fb11f54378bdf35220db7b63b7b6b7498",
+  "sha256_model": "7ba7aa7ac37a4d41fdbbeba3a2af7ead18058552997e3a3cd1a3b2210c9e6b4c"
+}

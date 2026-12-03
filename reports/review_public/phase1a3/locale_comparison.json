@@ -1,0 +1,41 @@
+[
+  {
+    "en": "PG/pg65.webp",
+    "zh": "PG/pg65.webp",
+    "size_en": [
+      222,
+      296
+    ],
+    "size_zh": [
+      222,
+      296
+    ],
+    "pixel_difference_ratio_rgba": 0.1347699050401753
+  },
+  {
+    "en": "JDB/jdb14097.webp",
+    "zh": "JDB/jdb14097.webp",
+    "size_en": [
+      222,
+      296
+    ],
+    "size_zh": [
+      222,
+      296
+    ],
+    "pixel_difference_ratio_rgba": 0.943054541027514
+  },
+  {
+    "en": "PRAGMATICPLAY/ppvswaysdogs.webp",
+    "zh": "PP_ZH/ppvswaysdogs.webp",
+    "size_en": [
+      222,
+      296
+    ],
+    "size_zh": [
+      222,
+      296
+    ],
+    "pixel_difference_ratio_rgba": 0.1985025566106647
+  }
+]

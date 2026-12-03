@@ -1,0 +1,35 @@
+﻿group,filename,role,phase1a_visual_status,phase1a1_visual_status,observation
+PP_ZH,ppvs10fireice.webp,regression,needs_refinement,needs_refinement,服装遮罩缩小但腰部与手臂衔接仍失真
+PP_ZH,ppvs15fairytale.webp,regression,direct_use_candidate,direct_use_candidate,花饰轮廓连续且标题已去除
+PP_ZH,ppvs1ball.webp,regression,direct_use_candidate,direct_use_candidate,红色过渡与基线相近且主图结构保留
+PP_ZH,ppvs20asgard.webp,regression,direct_use_candidate,direct_use_candidate,剑与服装结构未见明显回退
+PP_ZH,ppvs20bigmass.webp,regression,direct_use_candidate,direct_use_candidate,蓝色过渡与人物结构基本稳定
+PP_ZH,ppvs20cbrhst.webp,regression,needs_refinement,needs_refinement,紫色背景中的长条阴影和字轮廓仍可见
+PP_ZH,ppvs20fh.webp,regression,direct_use_candidate,direct_use_candidate,局部拟合消除了绿色渐变中的明显阴影
+PP_ZH,ppvs20goldclust.webp,regression,direct_use_candidate,direct_use_candidate,草地与淡绿渐变在原尺寸下连续
+PP_ZH,ppvs20lampinf.webp,regression,direct_use_candidate,direct_use_candidate,人物边缘和橙色页脚过渡基本稳定
+PP_ZH,ppvs20octobeer.webp,regression,direct_use_candidate,direct_use_candidate,杯子和前景仍连贯且标题不可辨认
+PP_ZH,ppvs25btygold.webp,regression,direct_use_candidate,direct_use_candidate,外套与紫色背景和基线相近
+PP_ZH,ppvs25dwarves_new.webp,regression,needs_refinement,direct_use_candidate,原图锅上已有绿叶且新结果的叶片比旧结果更完整
+PP_ZH,ppvs4096mystery.webp,regression,direct_use_candidate,direct_use_candidate,下方服装渐变与基线相近
+PP_ZH,ppvs40sh.webp,regression,needs_refinement,direct_use_candidate,局部拟合消除了红色渐变中的可辨字形残影
+PP_ZH,ppvs5balidragon.webp,regression,needs_refinement,needs_refinement,腹部圆形纹样仍有不自然的接缝与笔触
+PP_ZH,ppvs7776secrets.webp,regression,direct_use_candidate,direct_use_candidate,衣领和紫色过渡未见明显回退
+PP_ZH,ppvswaysladythf.webp,regression,direct_use_candidate,direct_use_candidate,衣物和配饰纹理连续性基本保持
+PP_ZH,ppvswayssanator.webp,regression,direct_use_candidate,direct_use_candidate,深色衣物和下方雾化过渡基本保持
+9GAME,pt180101.webp,development,,needs_refinement,粉色背景仍可见暗色字形痕迹
+9GAME,pt190214.webp,development,,direct_use_candidate,蓝色背景相对均匀且页脚可读
+9GAME,pt220402.webp,development,,needs_refinement,绿色区域有深色修补纹理和字形残影
+9GAME,pt210704.webp,holdout,,needs_refinement,蓝色区域仍可见横向边界与标题残影
+CQ9,cq9137.webp,development,,needs_refinement,背景有紫色条带且 HOT 旁标与嵌图艺术字保留
+CQ9,cq9161.webp,development,,needs_refinement,黄色底纹中仍有暗色补块
+CQ9,cq9188.webp,development,,direct_use_candidate,蓝色渐变连贯且上方嵌图艺术字完整
+CQ9,cq9182.webp,holdout,,direct_use_candidate,独立标题清除且画面内雷神艺术字保留
+JDB,jdb14033.webp,development,,needs_refinement,绿色区有标题暗影且保留画面内英文艺术字和倍率标记
+JDB,jdb14097.webp,development,,needs_refinement,下方有两行残影且 X-HUGE 是否应保留待负责人确认
+JDB,jdb14103.webp,development,,needs_refinement,右侧衣服出现条状伪影且下行混排的 X-Lock 归属待确认
+JDB,jdb14094.webp,holdout,,needs_refinement,下行阴影和局部色块明显且 X-HUGE 是否应保留待负责人确认
+PG,pg117.webp,development,,direct_use_candidate,杯底和托盘轮廓总体连续且可辨文字已消除
+PG,pg1655268.webp,development,,needs_refinement,皇冠下方红色纹饰出现重影
+PG,pg61.webp,development,,needs_refinement,下方衣袍和橙色渐变有明显模糊痕迹且扇面文字保留
+PG,pg1879752.webp,holdout,,needs_refinement,紫色渐变中仍可辨认标题残影

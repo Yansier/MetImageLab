@@ -1,0 +1,41 @@
+﻿batch,filename,status,primary_issue,secondary_issue,observation
+batch_01,pgvsways5lions2.webp,needs_refinement,scope_uncertain,texture_artifact,MEGAWAYS 2 随中文标题被移除且狮子下缘纹理有暗色接缝
+batch_01,ppvs10bbbrlact.webp,needs_refinement,structure_damage,residual_shadow,人物裤腿重建边缘模糊并夹有标题残影
+batch_01,ppvs10jnmntzma.webp,direct_use_candidate,,,衣服和橙色渐变衔接基本自然
+batch_01,ppvs12tropicana.webp,needs_refinement,structure_damage,texture_artifact,衣服上的花纹和吊牌下缘出现不连贯笔触
+batch_01,ppvs20candybltz2.webp,needs_refinement,color_patch,residual_shadow,粉色区域出现明显横带并留有暗字痕迹
+batch_01,ppvs20procountxm.webp,needs_refinement,residual_shadow,color_patch,礼盒和手臂下方仍可见双行暗影
+batch_01,ppvs20santa.webp,direct_use_candidate,,,胡须轮廓保留且蓝色背景无明显字形
+batch_01,ppvs20santawonder.webp,needs_refinement,residual_shadow,,粉红区域横排暗影仍可辨
+batch_01,ppvs20splmystery.webp,direct_use_candidate,,,法袍与胡须下缘平顺且主要纹饰连续
+batch_01,ppvs20sugarnudge.webp,needs_refinement,residual_shadow,,POWERNUDGE 的暗轮廓仍明显
+batch_01,ppvs20supermania.webp,needs_refinement,residual_shadow,,紫色衣服下部留有多个暗色字形片段
+batch_01,ppvs20wwgcluster.webp,needs_refinement,structure_damage,residual_shadow,牛仔下方前景重建出现不连贯形状和暗痕
+batch_01,ppvs25holiday.webp,direct_use_candidate,,,格子衣服向粉色背景过渡自然
+batch_01,ppvs25pandagold.webp,direct_use_candidate,,,熊猫身体与绿色渐变连续
+batch_01,ppvs25pyramid.webp,needs_refinement,color_patch,,沙地中有与原纹理不一致的横向深色块
+batch_01,ppvs25sleepdrag.webp,direct_use_candidate,,,龙头下缘与火焰衔接可接受
+batch_01,ppvs50safariking.webp,direct_use_candidate,,,草地纹理总体连续且标题不可辨
+batch_01,ppvs5supergummy.webp,direct_use_candidate,,,糖熊脚部对称且渐变背景基本连贯
+batch_01,ppvswayscryscav.webp,needs_refinement,scope_uncertain,residual_shadow,MEGAWAYS 被移除且蓝底仍见暗影
+batch_01,ppvswaysrabbits.webp,needs_refinement,scope_uncertain,texture_artifact,MEGAWAYS 被移除且金色底纹附近出现重复笔触
+batch_02,ppcs5triple8gold.webp,needs_refinement,target_selection,mask_anomaly,GOLD 艺术字被列入目标框但浅色策略弃用该框且可见的大标仍保留
+batch_02,ppvs10cenrlgdevl.webp,direct_use_candidate,,,双行中文标题消除且两人和背景衔接自然
+batch_02,ppvs10fisheye.webp,needs_refinement,residual_shadow,color_patch,水下地面有暗字和矩形区域
+batch_02,ppvs10noodles.webp,direct_use_candidate,,,熊猫双脚形状和棕色背景连续
+batch_02,ppvs20candyia.webp,needs_refinement,residual_shadow,color_patch,蓝底仍有暗色笔画与模糊块
+batch_02,ppvs20hstgldngt.webp,direct_use_candidate,,,牛仔衣服分界基本连续
+batch_02,ppvs20mtreasure.webp,direct_use_candidate,,,海盗衣襟与海面总体连贯
+batch_02,ppvs20popbottles.webp,needs_refinement,residual_shadow,,杯底下蓝色区仍有可辨暗字
+batch_02,ppvs20rockvegas.webp,direct_use_candidate,,,前景青蓝薄雾过渡自然且未见可辨字形
+batch_02,ppvs20sh.webp,needs_refinement,color_patch,,二次曲面修复消除文字但改变了背景横纹连续性
+batch_02,ppvs20sugrushss.webp,needs_refinement,color_patch,residual_shadow,粉色棉花糖上有明显灰暗块和残影
+batch_02,ppvs20superx.webp,direct_use_candidate,,,橙色渐变拟合自然且主体和页脚保留
+batch_02,ppvs243queenie.webp,direct_use_candidate,,,服饰下缘与蓝色光晕过渡可接受
+batch_02,ppvs40pirgold.webp,needs_refinement,residual_shadow,,双行文字中的下行仍留下暗色笔画
+batch_02,ppvs40wildrun.webp,needs_refinement,residual_shadow,,绿底可清楚看到多字暗轮廓
+batch_02,ppvs9hotroll.webp,needs_refinement,residual_shadow,,HOT 与 TM 保留但中文标题位置仍有明显暗纹
+batch_02,ppvswaysbbhas.webp,needs_refinement,scope_uncertain,structure_damage,MEGAWAYS 被移除且机械卷轴和背景出现不连贯纹理
+batch_02,ppvswayscharms.webp,needs_refinement,scope_uncertain,residual_shadow,MEGAWAYS 被移除且下方仍有深色痕迹
+batch_02,ppvswaysdogs.webp,needs_refinement,scope_uncertain,residual_shadow,MEGAWAYS 被移除且两行暗影均可见
+batch_02,ppvswaysmonkey.webp,direct_use_candidate,,,吊坠和身体保留且蓝色渐变平顺

@@ -1,0 +1,35 @@
+{
+  "input_count": 5,
+  "status_counts": {
+    "completed_pending_visual": 5
+  },
+  "ocr_load_seconds": 0.22834740008693188,
+  "lama_load_seconds": 2.9179301999974996,
+  "device": "cuda",
+  "batch_seconds_excluding_model_load": 13.1587,
+  "mean_total_seconds": 2.6315,
+  "median_total_seconds": 0.7616,
+  "torch_version": "2.0.1+cu117",
+  "torch_compiled_cuda": "11.7",
+  "torch_cuda_available": true,
+  "gpu_name": "NVIDIA GeForce MX450",
+  "arguments": {
+    "input": ".\\samples",
+    "output": ".\\outputs\\phase1a1\\PP_ZH\\diagnostics\\light_d2_hybrid",
+    "report_dir": ".\\reports\\phase1a1\\PP_ZH\\diagnostics\\light_d2_hybrid",
+    "engine": "hybrid",
+    "model": "models\\big-lama.pt",
+    "device": "auto",
+    "detection_scale": 2.0,
+    "target_bottom_fraction": 0.45,
+    "target_side_margin": 0.0,
+    "preserve_top_fraction": 0.0,
+    "preserve_footer_fraction": 0.11,
+    "dilation": 2,
+    "mask_mode": "light",
+    "max_mask_ratio": 0.25,
+    "baseline_count": 6,
+    "skip_residual_check": false,
+    "overwrite": false
+  }
+}

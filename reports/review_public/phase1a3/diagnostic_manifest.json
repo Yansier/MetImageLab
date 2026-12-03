@@ -1,0 +1,132 @@
+{
+  "9GAME": [
+    {
+      "group": "9GAME",
+      "original_relative_path": "9GAME/pt180101.webp",
+      "original_filename": "pt180101.webp",
+      "source_sha256": "c1e116b13f88fac3ee2215350cb42e97939b52be9e456554f11f857112bd4af9"
+    },
+    {
+      "group": "9GAME",
+      "original_relative_path": "9GAME/pt180906.webp",
+      "original_filename": "pt180906.webp",
+      "source_sha256": "02fa5b67c4647f7f3b2158fbf4830cbdbb18866b8c7d92a6d48ddb386c7d4f24"
+    },
+    {
+      "group": "9GAME",
+      "original_relative_path": "9GAME/pt210702.webp",
+      "original_filename": "pt210702.webp",
+      "source_sha256": "cd8cff9fc6a776adaeaef9a60d59f941ca6ba22ccb348820e5cb42b8361319fd"
+    },
+    {
+      "group": "9GAME",
+      "original_relative_path": "9GAME/pt24121001.webp",
+      "original_filename": "pt24121001.webp",
+      "source_sha256": "a351200b16d1d595a840c197901f19b0e67ee905656d721f6ec9a3950e016731"
+    }
+  ],
+  "CQ9": [
+    {
+      "group": "CQ9",
+      "original_relative_path": "CQ9/cq9108.webp",
+      "original_filename": "cq9108.webp",
+      "source_sha256": "2f9375353b65552cd3e9e05401629820d5036723bf885dd905c96c007f5f52c1"
+    },
+    {
+      "group": "CQ9",
+      "original_relative_path": "CQ9/cq9182.webp",
+      "original_filename": "cq9182.webp",
+      "source_sha256": "ff21f474c8850e9d405c593e7a8716e34783e778eb5d046482d159f13e36617e"
+    },
+    {
+      "group": "CQ9",
+      "original_relative_path": "CQ9/cq9229.webp",
+      "original_filename": "cq9229.webp",
+      "source_sha256": "0cd2bf8d1c7abb22591aa8904a385a93cb74d3870d6d6b52acefac539996b1a6"
+    },
+    {
+      "group": "CQ9",
+      "original_relative_path": "CQ9/cq964.webp",
+      "original_filename": "cq964.webp",
+      "source_sha256": "08ac4f6cc05c2a795ab663985ed905eda78db2c0598c5a264d99e7965ba475ff"
+    }
+  ],
+  "JDB": [
+    {
+      "group": "JDB",
+      "original_relative_path": "JDB/jdb14016.webp",
+      "original_filename": "jdb14016.webp",
+      "source_sha256": "70a512d4a1e18c37a271bc8b538bc5594d3f092ad39d198821021773314351b4"
+    },
+    {
+      "group": "JDB",
+      "original_relative_path": "JDB/jdb8003.webp",
+      "original_filename": "jdb8003.webp",
+      "source_sha256": "26af9139cd6844908ae1b17db81f3fd9c04b5e8af454aa704114636acdfbbab4"
+    },
+    {
+      "group": "JDB",
+      "original_relative_path": "JDB/jdb14097.webp",
+      "original_filename": "jdb14097.webp",
+      "source_sha256": "d780e3bb7ca5b32bde0d84e61581f4dcb170aff0bb42b6ea4725613723397d81"
+    },
+    {
+      "group": "JDB",
+      "original_relative_path": "JDB/jdb14103.webp",
+      "original_filename": "jdb14103.webp",
+      "source_sha256": "8ec07837f242f736b4d7026b44fe1a9a2477263bc6c595517e32af89cb912c57"
+    }
+  ],
+  "PG": [
+    {
+      "group": "PG",
+      "original_relative_path": "PG/pg65.webp",
+      "original_filename": "pg65.webp",
+      "source_sha256": "0b08320ae675b50896457606faf938e8a14882555044b034629dda7f10bacd51"
+    },
+    {
+      "group": "PG",
+      "original_relative_path": "PG/pg1929177.webp",
+      "original_filename": "pg1929177.webp",
+      "source_sha256": "38d71776a859ae2419ebf7bc6109cb55be64ed36b4746ec31bc32757103d8740"
+    },
+    {
+      "group": "PG",
+      "original_relative_path": "PG/pg1935269.webp",
+      "original_filename": "pg1935269.webp",
+      "source_sha256": "3967ed1738a804d32da76d44d4bd78eef0b5c48a3903cadba3ed7a750b4de800"
+    },
+    {
+      "group": "PG",
+      "original_relative_path": "PG/pg1312883.webp",
+      "original_filename": "pg1312883.webp",
+      "source_sha256": "801120f5f20e8fd295e39a69751955555422d9ebf2c2358d248239ed3d9ee784"
+    }
+  ],
+  "PRAGMATICPLAY": [
+    {
+      "group": "PRAGMATICPLAY",
+      "original_relative_path": "PRAGMATICPLAY/ppvs20bl.webp",
+      "original_filename": "ppvs20bl.webp",
+      "source_sha256": "d7f11e10e2428d3f6758f009bafa26e2d46c741587543d8203de612654f3d452"
+    },
+    {
+      "group": "PRAGMATICPLAY",
+      "original_relative_path": "PRAGMATICPLAY/ppvs25goldpartya.webp",
+      "original_filename": "ppvs25goldpartya.webp",
+      "source_sha256": "3ca18c72419796ff6028855721ef914e2c3e516a4adfee3d3593d1750d108e0e"
+    },
+    {
+      "group": "PRAGMATICPLAY",
+      "original_relative_path": "PRAGMATICPLAY/ppvswaysdogs.webp",
+      "original_filename": "ppvswaysdogs.webp",
+      "source_sha256": "f399c9624ddb971dd1bef34d23063aebcbc1625948130eb60e3e9af370797fe4"
+    },
+    {
+      "group": "PRAGMATICPLAY",
+      "original_relative_path": "PRAGMATICPLAY/ppcs5triple8gold.webp",
+      "original_filename": "ppcs5triple8gold.webp",
+      "source_sha256": "f48195be01211dc81702f7d8a18c6995989e8a4efffe96e67236c3017059e1b6"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "PP_ZH": [
+    {
+      "filename": "ppvs20goldclust.webp",
+      "sha256": "1f7ab1c5fea84da611620e4560675e92a6a8f45328b1901fa2a09544dd195e94",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs20lampinf.webp",
+      "sha256": "f7c2667b2ef320cff78b40a84c48f9a34c3c69e270545875c428852822ac6002",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs10fireice.webp",
+      "sha256": "e437d3e2096b2dce5e6ff83656af287455fdf5fc29071de7f3dcd96242aef924",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs25btygold.webp",
+      "sha256": "05e861022dbf7dc6180bcf779be75f188348d1387cdfb6d1ef70a0134244e89e",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvswayssanator.webp",
+      "sha256": "d7c73f34aea561efbdec42abc4b95b90a2c15380892776a579a6729155756560",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs25dwarves_new.webp",
+      "sha256": "91fa31e5bcf312900acc6dc2ab95196a55ec259c33176e23366107d8c2247495",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs4096mystery.webp",
+      "sha256": "82ba7ca0ccc6b7bfd5ae708575ed3fbab0c65f67972ae462c575b0a09e22c760",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs7776secrets.webp",
+      "sha256": "f1d57ddb39935a5ad714ed62da286af1389d6319453f288287d4cf7d720f6138",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs20cbrhst.webp",
+      "sha256": "540859d45456cfdd7ac37b7a6f72903d7d7d171662b97d1278b892c06c847a1c",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvswaysladythf.webp",
+      "sha256": "d1998db04464e6bf79fd0b7eaa051408af65d65c654c321e4f4c08900f450c69",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs20bigmass.webp",
+      "sha256": "613ef7f4b6eebf97097b4f71df77a605bb9c1c72687aaae673b79fc4c9fd13f7",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs20octobeer.webp",
+      "sha256": "f69070ed50e2a12e3902956f3bba62d225928d5329d2c0f0d64ea4c6ca21fd15",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs15fairytale.webp",
+      "sha256": "30aec753a3dc728865a47ff8f4cc4efb40d857062273268c2ac511597678ac9e",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs20fh.webp",
+      "sha256": "0d26ab52ac458e44365cb38bb41fc5d703bb0cf89a5f105d24258eee06bad495",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs20asgard.webp",
+      "sha256": "d7209b5dbd7c7249eee106458f1345dfbde286b1106a3607a582ce9d12cb586f",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs40sh.webp",
+      "sha256": "c77e3006a8fa892ef9840cb187ecd9fb65effc768a52009e62d7bc0fa4420621",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs1ball.webp",
+      "sha256": "f470ba120bc5420eddb8ec93474a2cae51b5676459b2d35f8ea71837aa5c5bac",
+      "role": "regression"
+    },
+    {
+      "filename": "ppvs5balidragon.webp",
+      "sha256": "bd00c8ef8442cb0df869c6026e014a160b5f703a807fbd625a07398451aefedd",
+      "role": "regression"
+    }
+  ],
+  "9GAME": [
+    {
+      "filename": "pt180101.webp",
+      "sha256": "f930962b023889517e61dce5d213b287c349e0f6fb597e4f79902f9318ba25cc",
+      "role": "development"
+    },
+    {
+      "filename": "pt190214.webp",
+      "sha256": "f19e2583b5e5866fd6e2463f4637089f81b57e36bf26935707dc94a8afb31e83",
+      "role": "development"
+    },
+    {
+      "filename": "pt220402.webp",
+      "sha256": "488f76fd5ca93b94ac5f4cd477d5735fe55ff8ee6345ac7454f65c68cb4d4b02",
+      "role": "development"
+    },
+    {
+      "filename": "pt210704.webp",
+      "sha256": "4085780f94ba563f865017e76e32baf7d6591abef8c1f14a5d9ab1ab0fed1dd2",
+      "role": "holdout"
+    }
+  ],
+  "CQ9": [
+    {
+      "filename": "cq9137.webp",
+      "sha256": "0a1a68062e0d49d445ed073e07c4cd2d9c3fdc170b3a7c182f26d03200f2296a",
+      "role": "development"
+    },
+    {
+      "filename": "cq9161.webp",
+      "sha256": "4b580b45b42e64f13dc02cfc7b73dcecd8c7d9ba9e285f8776284b7ebe948a4f",
+      "role": "development"
+    },
+    {
+      "filename": "cq9188.webp",
+      "sha256": "96a85cc728eb05e1b2b3dcff091ac8d73d92ea7a905c0cb84c2bca275ee17856",
+      "role": "development"
+    },
+    {
+      "filename": "cq9182.webp",
+      "sha256": "450292795699e8e3bd28b945f36121ecc13f653e066f13b311910d2970ffb9b3",
+      "role": "holdout"
+    }
+  ],
+  "JDB": [
+    {
+      "filename": "jdb14033.webp",
+      "sha256": "1abcae29bd6498345679169423ced93f6afa9860edf4bc1325b11f4148cd96b1",
+      "role": "development"
+    },
+    {
+      "filename": "jdb14097.webp",
+      "sha256": "8723428d1c122be77abb93c3849a3e3c96526f5599579fa3b34ab9fa39c139d5",
+      "role": "development"
+    },
+    {
+      "filename": "jdb14103.webp",
+      "sha256": "f6caaae39bf5709bf26b3104a2615e47d135756b02d439774cee70c8e7cf142a",
+      "role": "development"
+    },
+    {
+      "filename": "jdb14094.webp",
+      "sha256": "93329c467dfee67e6eb1f46a3b30b3e9c587277c9f86a3c231f7c79da33535a6",
+      "role": "holdout"
+    }
+  ],
+  "PG": [
+    {
+      "filename": "pg117.webp",
+      "sha256": "d9b03dd7a4548bbe274873ed484f23196ada81e1791fd60cd9f8020459389bbe",
+      "role": "development"
+    },
+    {
+      "filename": "pg1655268.webp",
+      "sha256": "db6d7b2a9b68f951e9e92e57979956eb2077fcbfc6bcf4fd6c0a42874afafd4c",
+      "role": "development"
+    },
+    {
+      "filename": "pg61.webp",
+      "sha256": "def0d53b3cb5e9d19c10a4cee8f1f27dcc293ac161f56963fefc36a041cd233e",
+      "role": "development"
+    },
+    {
+      "filename": "pg1879752.webp",
+      "sha256": "67ee784b3ce868f8dcb3e4d671cd73e5b2b910337e819705d8b73130587eb2a0",
+      "role": "holdout"
+    }
+  ]
+}

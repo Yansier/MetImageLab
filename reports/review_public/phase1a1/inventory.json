@@ -1,0 +1,161 @@
+{
+  "groups": {
+    "9GAME": {
+      "image_count": 71,
+      "decoded": 71,
+      "formats": {
+        "WEBP": 71
+      },
+      "sizes": {
+        "222x296": 71
+      },
+      "modes": {
+        "RGB": 71
+      },
+      "transparent": 0,
+      "nonimage_count": 1,
+      "nonimage_types": {
+        ".txt": 1
+      },
+      "decode_errors": [],
+      "nested_entries": [],
+      "preview_files": [
+        "pt180101.webp",
+        "pt180701.webp",
+        "pt190214.webp",
+        "pt210102.webp",
+        "pt210202.webp",
+        "pt210602.webp",
+        "pt210905.webp",
+        "pt220402.webp",
+        "pt220701.webp",
+        "pt24101703.webp",
+        "pt24121001.webp",
+        "pt900627.webp"
+      ]
+    },
+    "CQ9": {
+      "image_count": 35,
+      "decoded": 35,
+      "formats": {
+        "WEBP": 35
+      },
+      "sizes": {
+        "222x296": 35
+      },
+      "modes": {
+        "RGB": 35
+      },
+      "transparent": 0,
+      "nonimage_count": 1,
+      "nonimage_types": {
+        ".txt": 1
+      },
+      "decode_errors": [],
+      "nested_entries": [],
+      "preview_files": [
+        "cq910.webp",
+        "cq9116.webp",
+        "cq9127.webp",
+        "cq9137.webp",
+        "cq915.webp",
+        "cq9161.webp",
+        "cq9188.webp",
+        "cq9208.webp",
+        "cq931.webp",
+        "cq964.webp",
+        "cq979.webp",
+        "cq99.webp"
+      ]
+    },
+    "JDB": {
+      "image_count": 72,
+      "decoded": 72,
+      "formats": {
+        "WEBP": 72
+      },
+      "sizes": {
+        "222x296": 72
+      },
+      "modes": {
+        "RGB": 72
+      },
+      "transparent": 0,
+      "nonimage_count": 1,
+      "nonimage_types": {
+        ".txt": 1
+      },
+      "decode_errors": [],
+      "nested_entries": [],
+      "preview_files": [
+        "jdb121001.webp",
+        "jdb121007.webp",
+        "jdb14033.webp",
+        "jdb14053.webp",
+        "jdb14084.webp",
+        "jdb14090.webp",
+        "jdb14097.webp",
+        "jdb14103.webp",
+        "jdb14110.webp",
+        "jdb18020.webp",
+        "jdb6001.webp",
+        "jdb8048.webp"
+      ]
+    },
+    "PG": {
+      "image_count": 165,
+      "decoded": 165,
+      "formats": {
+        "WEBP": 165
+      },
+      "sizes": {
+        "222x296": 165
+      },
+      "modes": {
+        "RGB": 165
+      },
+      "transparent": 0,
+      "nonimage_count": 0,
+      "nonimage_types": {},
+      "decode_errors": [],
+      "nested_entries": [],
+      "preview_files": [
+        "pg1.webp",
+        "pg117.webp",
+        "pg132.webp",
+        "pg1492288.webp",
+        "pg1655268.webp",
+        "pg1804577.webp",
+        "pg1940257.webp",
+        "pg2081892.webp",
+        "pg38.webp",
+        "pg61.webp",
+        "pg82.webp",
+        "pg98.webp"
+      ]
+    },
+    "PP_ZH": {
+      "image_count": 619,
+      "decoded": 619,
+      "formats": {
+        "WEBP": 619
+      },
+      "sizes": {
+        "222x296": 615,
+        "444x592": 4
+      },
+      "modes": {
+        "RGB": 618,
+        "RGBA": 1
+      },
+      "transparent": 1,
+      "nonimage_count": 1,
+      "nonimage_types": {
+        ".txt": 1
+      },
+      "decode_errors": [],
+      "nested_entries": []
+    }
+  },
+  "same_name": {}
+}

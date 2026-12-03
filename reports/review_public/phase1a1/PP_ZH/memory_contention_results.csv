@@ -1,0 +1,121 @@
+﻿filename,sha256,original_width,original_height,original_mode,detection_count,target_detection_count,outside_target_count,protection_conflicts,mask_fallbacks,residual_detection_count,residual_check_seconds,gradient_error_p90,detection_confidence,mask_area_ratio,detection_seconds,baseline_inpaint_seconds,inpaint_seconds,total_seconds,model,device,process_rss_mb,gpu_peak_memory_mb,output_width,output_height,output_format,size_check,outside_mask_changed_pixels,protected_changed_pixels,alpha_changed_pixels,status,review_flags,review_reason,error
+ppvs10fireice.webp,e437d3e2096b2dce5e6ff83656af287455fdf5fc29071de7f3dcd96242aef924,222,296,RGB,3,2,1,0,0,0,0.0,,unavailable_det_only,0.079788,1.146295199985616,not_run,0.0,14.510600399924442,,,2278.0,not_measured,,,,,,,,failed,,,"RuntimeError: The following operation failed in the TorchScript interpreter.
+Traceback of TorchScript, serialized code (most recent call last):
+  File ""code/__torch__.py"", line 11, in forward
+    mask: Tensor) -> Tensor:
+    model = self.model
+    return (model).forward(mask, image, )
+            ~~~~~~~~~~~~~~ <--- HERE
+  File ""code/__torch__/saicinpainting/training/trainers/default.py"", line 13, in forward
+    masked_img = torch.mul(image, torch.rsub(mask, 1))
+    input = torch.cat([masked_img, mask], 1)
+    _0 = torch.mul(mask, (generator).forward(input, ))
+                          ~~~~~~~~~~~~~~~~~~ <--- HERE
+    _1 = torch.mul(torch.rsub(mask, 1), image)
+    return torch.add(_0, _1)
+  File ""code/__torch__/saicinpainting/training/modules/ffc.py"", line 10, in forward
+    input: Tensor) -> Tensor:
+    model = self.model
+    return (model).forward(input, )
+            ~~~~~~~~~~~~~~ <--- HERE
+class FFC_BN_ACT(Module):
+  __parameters__ = []
+  File ""code/__torch__/torch/nn/modules/container/___torch_mangle_818.py"", line 81, in forward
+    _32 = (_4).forward((_3).forward((_2).forward(_29, ), ), )
+    _36, _37, = _32
+    _38, _39, = (_5).forward(_36, _37, )
+                 ~~~~~~~~~~~ <--- HERE
+    _40, _41, = (_6).forward(_38, _39, )
+    _42, _43, = (_7).forward(_40, _41, )
+  File ""code/__torch__/saicinpainting/training/modules/ffc.py"", line 62, in forward
+    conv2 = self.conv2
+    conv1 = self.conv1
+    _6 = (conv1).forward(argument_1, argument_2, )
+          ~~~~~~~~~~~~~~ <--- HERE
+    _7, _8, = _6
+    _9, _10, = (conv2).forward(_7, _8, )
+  File ""code/__torch__/saicinpainting/training/modules/ffc/___torch_mangle_55.py"", line 19, in forward
+    bn_l = self.bn_l
+    ffc = self.ffc
+    _0 = (ffc).forward(argument_1, argument_2, )
+          ~~~~~~~~~~~~ <--- HERE
+    _1, _2, = _0
+    _3 = (act_l).forward((bn_l).forward(_1, ), )
+  File ""code/__torch__/saicinpainting/training/modules/ffc/___torch_mangle_50.py"", line 22, in forward
+    input = torch.add(_0, _1)
+    _2 = torch.mul((convl2g).forward(argument_1, ), CONSTANTS.c1)
+    input0 = torch.add(_2, (convg2g).forward(argument_2, ))
+                            ~~~~~~~~~~~~~~~~ <--- HERE
+    return (input, input0)
+  File ""code/__torch__/saicinpainting/training/modules/ffc.py"", line 85, in forward
+    _11 = (downsample).forward()
+    _12 = (conv1).forward(argument_1, )
+    input = torch.add(torch.add(_12, (fu).forward(_12, )), CONSTANTS.c0)
+                                      ~~~~~~~~~~~ <--- HERE
+    return (conv2).forward(input, )
+class FourierUnit(Module):
+  File ""code/__torch__/saicinpainting/training/modules/ffc.py"", line 103, in forward
+    _13 = int(batch)
+    _14 = int(batch)
+    ffted = torch.fft_rfftn(argument_1, None, [-2, -1], ""ortho"")
+            ~~~~~~~~~~~~~~~ <--- HERE
+    _15 = [torch.real(ffted), torch.imag(ffted)]
+    ffted0 = torch.stack(_15, -1)
+
+Traceback of TorchScript, original code (most recent call last):
+<本机构建路径>(86): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(146): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(223): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(252): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(285): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(204): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(367): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(70): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(24): forward
+<本机构建路径>(1178): _slow_forward
+<本机构建路径>(1190): _call_impl
+<本机构建路径>(976): trace_module
+<本机构建路径>(759): trace
+<本机构建路径>(60): main
+<本机构建路径>(160): run_job
+<本机构建路径>(97): run
+<本机构建路径>(368): <lambda>
+<本机构建路径>(211): run_and_report
+<本机构建路径>(367): _run_hydra
+<本机构建路径>(49): decorated_main
+<本机构建路径>(78): <module>
+RuntimeError: cuFFT error: CUFFT_INTERNAL_ERROR
+"
+ppvs15fairytale.webp,30aec753a3dc728865a47ff8f4cc4efb40d857062273268c2ac511597678ac9e,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.06438670004718006,,,2279.09,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs1ball.webp,f470ba120bc5420eddb8ec93474a2cae51b5676459b2d35f8ea71837aa5c5bac,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.03963420004583895,,,2279.17,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs20asgard.webp,d7209b5dbd7c7249eee106458f1345dfbde286b1106a3607a582ce9d12cb586f,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.029089400079101324,,,2279.18,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs20bigmass.webp,613ef7f4b6eebf97097b4f71df77a605bb9c1c72687aaae673b79fc4c9fd13f7,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.03478560002986342,,,2279.19,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs20cbrhst.webp,540859d45456cfdd7ac37b7a6f72903d7d7d171662b97d1278b892c06c847a1c,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.03881820000242442,,,2279.19,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs20fh.webp,0d26ab52ac458e44365cb38bb41fc5d703bb0cf89a5f105d24258eee06bad495,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.0398873999947682,,,2279.2,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs20goldclust.webp,1f7ab1c5fea84da611620e4560675e92a6a8f45328b1901fa2a09544dd195e94,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.03106029995251447,,,2279.21,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs20lampinf.webp,f7c2667b2ef320cff78b40a84c48f9a34c3c69e270545875c428852822ac6002,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.04431509994901717,,,2279.22,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs20octobeer.webp,f69070ed50e2a12e3902956f3bba62d225928d5329d2c0f0d64ea4c6ca21fd15,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.05372129997704178,,,2279.22,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs25btygold.webp,05e861022dbf7dc6180bcf779be75f188348d1387cdfb6d1ef70a0134244e89e,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.022814199910499156,,,2279.22,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs25dwarves_new.webp,91fa31e5bcf312900acc6dc2ab95196a55ec259c33176e23366107d8c2247495,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.041356900008395314,,,2279.23,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs4096mystery.webp,82ba7ca0ccc6b7bfd5ae708575ed3fbab0c65f67972ae462c575b0a09e22c760,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.028212199918925762,,,2279.23,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs40sh.webp,c77e3006a8fa892ef9840cb187ecd9fb65effc768a52009e62d7bc0fa4420621,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.04010549990925938,,,2279.23,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs5balidragon.webp,bd00c8ef8442cb0df869c6026e014a160b5f703a807fbd625a07398451aefedd,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.04873729997780174,,,2279.23,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvs7776secrets.webp,f1d57ddb39935a5ad714ed62da286af1389d6319453f288287d4cf7d720f6138,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.053492599981836975,,,2279.23,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvswaysladythf.webp,d1998db04464e6bf79fd0b7eaa051408af65d65c654c321e4f4c08900f450c69,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.028191199991852045,,,2279.23,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"
+ppvswayssanator.webp,d7c73f34aea561efbdec42abc4b95b90a2c15380892776a579a6729155756560,222,296,RGB,0,0,0,0,0,0,0.0,,unavailable_det_only,0.0,0.0,not_run,0.0,0.03134980006143451,,,2279.24,not_measured,,,,,,,,failed,,,"MemoryError: Unable to allocate 8.36 MiB for an array with shape (992, 736, 3) and data type float32"

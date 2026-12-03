@@ -1,0 +1,1792 @@
+{
+  "9GAME/pt180101.webp": [
+    {
+      "polygon": [
+        [
+          42.5,
+          199.0
+        ],
+        [
+          182.5,
+          198.5
+        ],
+        [
+          183.0,
+          219.5
+        ],
+        [
+          42.5,
+          220.0
+        ]
+      ],
+      "text": "HEAVENLY",
+      "confidence": 0.9871343597769737,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          68.0,
+          222.5
+        ],
+        [
+          154.0,
+          223.5
+        ],
+        [
+          154.0,
+          252.5
+        ],
+        [
+          68.0,
+          252.0
+        ]
+      ],
+      "text": "LOVE",
+      "confidence": 0.9882793575525284,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          64.5,
+          267.0
+        ],
+        [
+          155.5,
+          267.0
+        ],
+        [
+          155.5,
+          281.0
+        ],
+        [
+          64.5,
+          281.0
+        ]
+      ],
+      "text": "PLAYTECH",
+      "confidence": 0.9967386573553085,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "9GAME/pt180906.webp": [
+    {
+      "polygon": [
+        [
+          72.5,
+          197.5
+        ],
+        [
+          150.0,
+          198.5
+        ],
+        [
+          149.5,
+          221.0
+        ],
+        [
+          72.5,
+          220.0
+        ]
+      ],
+      "text": "DISCO",
+      "confidence": 0.9806735873222351,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          37.0,
+          222.0
+        ],
+        [
+          187.0,
+          224.0
+        ],
+        [
+          186.5,
+          253.5
+        ],
+        [
+          36.5,
+          251.5
+        ]
+      ],
+      "text": "FRUITS 2",
+      "confidence": 0.9791155532002449,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          64.0,
+          266.0
+        ],
+        [
+          156.0,
+          266.0
+        ],
+        [
+          156.0,
+          281.0
+        ],
+        [
+          64.0,
+          281.0
+        ]
+      ],
+      "text": "PLAYTECH",
+      "confidence": 0.9976663514971733,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "9GAME/pt210702.webp": [
+    {
+      "polygon": [
+        [
+          65.0,
+          198.5
+        ],
+        [
+          158.0,
+          198.5
+        ],
+        [
+          158.0,
+          220.0
+        ],
+        [
+          65.0,
+          220.0
+        ]
+      ],
+      "text": "MOUNT",
+      "confidence": 0.9897482037544251,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          51.0,
+          223.5
+        ],
+        [
+          170.5,
+          223.5
+        ],
+        [
+          170.5,
+          252.0
+        ],
+        [
+          51.0,
+          252.0
+        ]
+      ],
+      "text": "BROMO",
+      "confidence": 0.9930405259132385,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          64.0,
+          266.0
+        ],
+        [
+          155.5,
+          266.0
+        ],
+        [
+          155.5,
+          281.0
+        ],
+        [
+          64.0,
+          281.0
+        ]
+      ],
+      "text": "PLAYTECH",
+      "confidence": 0.9979566857218742,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "9GAME/pt24121001.webp": [
+    {
+      "polygon": [
+        [
+          32.0,
+          14.0
+        ],
+        [
+          40.0,
+          9.5
+        ],
+        [
+          46.5,
+          21.5
+        ],
+        [
+          38.0,
+          25.5
+        ]
+      ],
+      "text": "",
+      "confidence": 0.0,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          49.5,
+          221.5
+        ],
+        [
+          171.5,
+          221.0
+        ],
+        [
+          171.5,
+          249.0
+        ],
+        [
+          49.5,
+          250.0
+        ]
+      ],
+      "text": "DDAKJI",
+      "confidence": 0.9964576562245687,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          64.0,
+          266.0
+        ],
+        [
+          155.5,
+          266.0
+        ],
+        [
+          155.5,
+          281.0
+        ],
+        [
+          64.0,
+          281.0
+        ]
+      ],
+      "text": "PLAYTECH",
+      "confidence": 0.9985089898109436,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "CQ9/cq9108.webp": [
+    {
+      "polygon": [
+        [
+          86.5,
+          112.0
+        ],
+        [
+          143.0,
+          98.5
+        ],
+        [
+          148.0,
+          119.5
+        ],
+        [
+          91.5,
+          132.5
+        ]
+      ],
+      "text": "再旋转",
+      "confidence": 0.9992125829060873,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          22.5,
+          154.0
+        ],
+        [
+          199.5,
+          156.0
+        ],
+        [
+          199.0,
+          196.0
+        ],
+        [
+          22.0,
+          194.0
+        ]
+      ],
+      "text": "直式跳更高",
+      "confidence": 0.8692085683345795,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          23.0,
+          198.0
+        ],
+        [
+          199.5,
+          197.5
+        ],
+        [
+          199.5,
+          219.5
+        ],
+        [
+          23.5,
+          220.0
+        ]
+      ],
+      "text": "JUMP HIGHER",
+      "confidence": 0.9548007520762357,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          47.5,
+          224.0
+        ],
+        [
+          174.5,
+          224.0
+        ],
+        [
+          174.5,
+          252.0
+        ],
+        [
+          47.5,
+          252.0
+        ]
+      ],
+      "text": "MOBILE",
+      "confidence": 0.989427795012792,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          54.0,
+          267.0
+        ],
+        [
+          166.0,
+          267.0
+        ],
+        [
+          166.0,
+          281.0
+        ],
+        [
+          54.0,
+          281.0
+        ]
+      ],
+      "text": "CQ9 GAMING",
+      "confidence": 0.9505484938621521,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "CQ9/cq9182.webp": [
+    {
+      "polygon": [
+        [
+          42.0,
+          156.0
+        ],
+        [
+          176.5,
+          156.0
+        ],
+        [
+          176.5,
+          203.5
+        ],
+        [
+          42.0,
+          203.5
+        ]
+      ],
+      "text": "雷神2",
+      "confidence": 0.9739091396331787,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          52.0,
+          220.5
+        ],
+        [
+          171.0,
+          222.5
+        ],
+        [
+          170.5,
+          251.0
+        ],
+        [
+          51.5,
+          249.0
+        ]
+      ],
+      "text": "TH0R2",
+      "confidence": 0.9262322783470154,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          54.0,
+          267.0
+        ],
+        [
+          166.0,
+          267.0
+        ],
+        [
+          166.0,
+          281.0
+        ],
+        [
+          54.0,
+          281.0
+        ]
+      ],
+      "text": "CQ9GAMING",
+      "confidence": 0.9852754010094537,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "CQ9/cq9229.webp": [
+    {
+      "polygon": [
+        [
+          23.0,
+          160.5
+        ],
+        [
+          180.5,
+          158.5
+        ],
+        [
+          181.0,
+          207.0
+        ],
+        [
+          23.5,
+          208.5
+        ]
+      ],
+      "text": "不夜城",
+      "confidence": 0.9984268744786581,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          72.0,
+          197.5
+        ],
+        [
+          158.0,
+          198.0
+        ],
+        [
+          157.5,
+          220.5
+        ],
+        [
+          71.5,
+          220.0
+        ]
+      ],
+      "text": "NIGHT",
+      "confidence": 0.9680980205535888,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          74.0,
+          223.5
+        ],
+        [
+          146.5,
+          223.5
+        ],
+        [
+          146.5,
+          252.0
+        ],
+        [
+          74.0,
+          252.0
+        ]
+      ],
+      "text": "CITY",
+      "confidence": 0.9950477480888367,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          54.0,
+          267.0
+        ],
+        [
+          166.0,
+          267.0
+        ],
+        [
+          166.0,
+          281.0
+        ],
+        [
+          54.0,
+          281.0
+        ]
+      ],
+      "text": "CQ9GAMING",
+      "confidence": 0.9896966417630514,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "CQ9/cq964.webp": [
+    {
+      "polygon": [
+        [
+          59.0,
+          161.0
+        ],
+        [
+          157.0,
+          161.0
+        ],
+        [
+          157.0,
+          201.5
+        ],
+        [
+          59.0,
+          201.5
+        ]
+      ],
+      "text": "宙斯",
+      "confidence": 0.8444688320159912,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          67.5,
+          220.5
+        ],
+        [
+          153.0,
+          220.5
+        ],
+        [
+          153.0,
+          250.5
+        ],
+        [
+          67.5,
+          250.5
+        ]
+      ],
+      "text": "ZEUS",
+      "confidence": 0.9918239265680313,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          54.5,
+          267.0
+        ],
+        [
+          165.5,
+          267.0
+        ],
+        [
+          165.5,
+          281.0
+        ],
+        [
+          54.5,
+          281.0
+        ]
+      ],
+      "text": "CQ9 GAMING",
+      "confidence": 0.9455700635910034,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "JDB/jdb14016.webp": [
+    {
+      "polygon": [
+        [
+          118.5,
+          164.5
+        ],
+        [
+          129.0,
+          154.0
+        ],
+        [
+          136.5,
+          161.0
+        ],
+        [
+          126.0,
+          171.5
+        ]
+      ],
+      "text": "服",
+      "confidence": 0.1883513182401657,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          121.5,
+          178.5
+        ],
+        [
+          133.5,
+          178.5
+        ],
+        [
+          133.5,
+          191.0
+        ],
+        [
+          121.5,
+          191.0
+        ]
+      ],
+      "text": "福",
+      "confidence": 0.2280997633934021,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          21.5,
+          222.5
+        ],
+        [
+          200.0,
+          222.5
+        ],
+        [
+          200.0,
+          249.0
+        ],
+        [
+          21.5,
+          249.0
+        ]
+      ],
+      "text": "KINGSMAN",
+      "confidence": 0.9888715222477913,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          53.5,
+          266.0
+        ],
+        [
+          167.0,
+          266.0
+        ],
+        [
+          167.0,
+          281.5
+        ],
+        [
+          53.5,
+          281.5
+        ]
+      ],
+      "text": "JDB GAMING",
+      "confidence": 0.862240481376648,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "JDB/jdb8003.webp": [
+    {
+      "polygon": [
+        [
+          7.0,
+          141.0
+        ],
+        [
+          210.5,
+          140.5
+        ],
+        [
+          211.0,
+          182.5
+        ],
+        [
+          7.0,
+          183.5
+        ]
+      ],
+      "text": "WINING",
+      "confidence": 0.9492216209570566,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          40.0,
+          188.5
+        ],
+        [
+          174.0,
+          184.5
+        ],
+        [
+          175.0,
+          222.5
+        ],
+        [
+          41.0,
+          226.0
+        ]
+      ],
+      "text": "WINNING",
+      "confidence": 0.8825743538992745,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          62.5,
+          224.5
+        ],
+        [
+          159.5,
+          224.5
+        ],
+        [
+          159.5,
+          251.0
+        ],
+        [
+          62.5,
+          251.0
+        ]
+      ],
+      "text": "MASK",
+      "confidence": 0.9914194196462631,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          53.0,
+          266.0
+        ],
+        [
+          167.0,
+          266.0
+        ],
+        [
+          167.0,
+          281.5
+        ],
+        [
+          53.0,
+          281.5
+        ]
+      ],
+      "text": "JDBGAMING",
+      "confidence": 0.9914016657405429,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "JDB/jdb14097.webp": [
+    {
+      "polygon": [
+        [
+          28.0,
+          199.5
+        ],
+        [
+          194.0,
+          199.5
+        ],
+        [
+          194.0,
+          220.0
+        ],
+        [
+          28.0,
+          220.0
+        ]
+      ],
+      "text": "FISHIN'FEVER",
+      "confidence": 0.9878276735544205,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          53.0,
+          227.0
+        ],
+        [
+          168.5,
+          227.0
+        ],
+        [
+          168.5,
+          251.0
+        ],
+        [
+          53.0,
+          251.0
+        ]
+      ],
+      "text": "X-HUGE",
+      "confidence": 0.995328406492869,
+      "role": "ambiguous_feature_label",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          53.5,
+          266.0
+        ],
+        [
+          167.0,
+          266.0
+        ],
+        [
+          167.0,
+          281.5
+        ],
+        [
+          53.5,
+          281.5
+        ]
+      ],
+      "text": "JDB GAMING",
+      "confidence": 0.9865977466106415,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "JDB/jdb14103.webp": [
+    {
+      "polygon": [
+        [
+          16.0,
+          197.0
+        ],
+        [
+          206.5,
+          198.0
+        ],
+        [
+          206.5,
+          219.5
+        ],
+        [
+          15.5,
+          218.5
+        ]
+      ],
+      "text": "VOYAGE OF CRYO",
+      "confidence": 0.9901818420205798,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          6.0,
+          228.5
+        ],
+        [
+          217.0,
+          228.5
+        ],
+        [
+          217.0,
+          248.5
+        ],
+        [
+          6.0,
+          248.5
+        ]
+      ],
+      "text": "GUNNER X-LOCK",
+      "confidence": 0.9771599448644198,
+      "role": "ambiguous_feature_label",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          53.0,
+          265.5
+        ],
+        [
+          167.5,
+          265.5
+        ],
+        [
+          167.5,
+          282.5
+        ],
+        [
+          53.0,
+          282.5
+        ]
+      ],
+      "text": "JDB GAMING",
+      "confidence": 0.9888165891170502,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PG/pg65.webp": [
+    {
+      "polygon": [
+        [
+          51.0,
+          2.0
+        ],
+        [
+          175.5,
+          4.0
+        ],
+        [
+          173.5,
+          123.0
+        ],
+        [
+          48.5,
+          121.0
+        ]
+      ],
+      "text": "胡",
+      "confidence": 0.9999274015426636,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          3.0,
+          56.0
+        ],
+        [
+          47.0,
+          56.0
+        ],
+        [
+          47.0,
+          101.5
+        ],
+        [
+          3.0,
+          101.5
+        ]
+      ],
+      "text": "發",
+      "confidence": 0.26427310705184937,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          48.5,
+          199.0
+        ],
+        [
+          175.0,
+          199.0
+        ],
+        [
+          175.0,
+          220.0
+        ],
+        [
+          48.5,
+          220.0
+        ]
+      ],
+      "text": "MAHJONG",
+      "confidence": 0.9954911981310163,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          63.0,
+          223.0
+        ],
+        [
+          159.0,
+          224.0
+        ],
+        [
+          159.0,
+          251.5
+        ],
+        [
+          63.0,
+          251.0
+        ]
+      ],
+      "text": "WAYS",
+      "confidence": 0.9937745183706284,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          74.5,
+          265.5
+        ],
+        [
+          145.5,
+          265.5
+        ],
+        [
+          145.5,
+          281.5
+        ],
+        [
+          74.5,
+          281.5
+        ]
+      ],
+      "text": "PGSOFT",
+      "confidence": 0.9985918502012888,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PG/pg1929177.webp": [
+    {
+      "polygon": [
+        [
+          45.5,
+          198.0
+        ],
+        [
+          177.0,
+          199.0
+        ],
+        [
+          177.0,
+          220.0
+        ],
+        [
+          45.0,
+          219.0
+        ]
+      ],
+      "text": "KRAKEN'S",
+      "confidence": 0.9576227143406868,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          17.0,
+          224.0
+        ],
+        [
+          205.0,
+          224.0
+        ],
+        [
+          205.0,
+          251.0
+        ],
+        [
+          17.0,
+          251.0
+        ]
+      ],
+      "text": "GOLD RUSH",
+      "confidence": 0.9849534697002835,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          74.0,
+          265.5
+        ],
+        [
+          145.5,
+          265.5
+        ],
+        [
+          145.5,
+          281.5
+        ],
+        [
+          74.0,
+          281.5
+        ]
+      ],
+      "text": "PGSOFT",
+      "confidence": 0.9980132679144541,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PG/pg1935269.webp": [
+    {
+      "polygon": [
+        [
+          64.0,
+          20.5
+        ],
+        [
+          104.5,
+          14.0
+        ],
+        [
+          107.5,
+          32.5
+        ],
+        [
+          67.5,
+          39.0
+        ]
+      ],
+      "text": "OG",
+      "confidence": 0.44361988455057144,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          17.5,
+          199.0
+        ],
+        [
+          204.5,
+          199.0
+        ],
+        [
+          204.5,
+          220.0
+        ],
+        [
+          17.5,
+          220.0
+        ]
+      ],
+      "text": "DINER FRENZY",
+      "confidence": 0.9579034497340521,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          60.5,
+          224.0
+        ],
+        [
+          160.0,
+          224.0
+        ],
+        [
+          160.0,
+          251.5
+        ],
+        [
+          60.5,
+          251.5
+        ]
+      ],
+      "text": "SPINS",
+      "confidence": 0.9908546447753906,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          75.0,
+          266.0
+        ],
+        [
+          145.0,
+          266.0
+        ],
+        [
+          145.0,
+          281.5
+        ],
+        [
+          75.0,
+          281.5
+        ]
+      ],
+      "text": "PGSOFT",
+      "confidence": 0.9974911113580068,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PG/pg1312883.webp": [
+    {
+      "polygon": [
+        [
+          31.0,
+          199.5
+        ],
+        [
+          192.0,
+          199.5
+        ],
+        [
+          192.0,
+          219.0
+        ],
+        [
+          31.0,
+          219.0
+        ]
+      ],
+      "text": "PROSPERITY",
+      "confidence": 0.9942259848117828,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          6.5,
+          227.0
+        ],
+        [
+          217.0,
+          227.0
+        ],
+        [
+          217.0,
+          248.5
+        ],
+        [
+          6.5,
+          248.5
+        ]
+      ],
+      "text": "FORTUNE TREE",
+      "confidence": 0.9576010853052139,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          75.0,
+          266.0
+        ],
+        [
+          145.0,
+          266.0
+        ],
+        [
+          145.0,
+          281.5
+        ],
+        [
+          75.0,
+          281.5
+        ]
+      ],
+      "text": "PGSOFT",
+      "confidence": 0.9952446420987447,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs20bl.webp": [
+    {
+      "polygon": [
+        [
+          19.5,
+          221.5
+        ],
+        [
+          203.5,
+          222.0
+        ],
+        [
+          203.5,
+          250.0
+        ],
+        [
+          19.5,
+          249.5
+        ]
+      ],
+      "text": "BUSY BEES",
+      "confidence": 0.9425955480999417,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9605044211660113,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvs25goldpartya.webp": [
+    {
+      "polygon": [
+        [
+          19.0,
+          198.0
+        ],
+        [
+          203.5,
+          198.5
+        ],
+        [
+          203.5,
+          220.5
+        ],
+        [
+          18.5,
+          220.0
+        ]
+      ],
+      "text": "GOLD PARTY 2",
+      "confidence": 0.9082090804974238,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          8.0,
+          227.5
+        ],
+        [
+          214.0,
+          227.5
+        ],
+        [
+          214.0,
+          251.0
+        ],
+        [
+          8.0,
+          251.0
+        ]
+      ],
+      "text": "AFTERHOURS",
+      "confidence": 0.9913355767726898,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.0
+        ],
+        [
+          188.5,
+          266.0
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATICPLAY",
+      "confidence": 0.9863832684663626,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppvswaysdogs.webp": [
+    {
+      "polygon": [
+        [
+          9.0,
+          198.5
+        ],
+        [
+          213.5,
+          198.5
+        ],
+        [
+          213.5,
+          220.5
+        ],
+        [
+          9.0,
+          220.5
+        ]
+      ],
+      "text": "THE DOG HOUSE",
+      "confidence": 0.9527965371425335,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          25.5,
+          229.5
+        ],
+        [
+          196.0,
+          229.5
+        ],
+        [
+          196.0,
+          252.5
+        ],
+        [
+          25.5,
+          252.5
+        ]
+      ],
+      "text": "MEGAWAYS",
+      "confidence": 0.9938192740082741,
+      "role": "ambiguous_feature_label",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          32.5,
+          266.5
+        ],
+        [
+          188.5,
+          266.5
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.5,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9691277827535357,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ],
+  "PRAGMATICPLAY/ppcs5triple8gold.webp": [
+    {
+      "polygon": [
+        [
+          28.0,
+          68.5
+        ],
+        [
+          69.5,
+          68.5
+        ],
+        [
+          69.5,
+          116.5
+        ],
+        [
+          28.0,
+          116.5
+        ]
+      ],
+      "text": "8",
+      "confidence": 0.9980596899986267,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          90.0,
+          67.0
+        ],
+        [
+          147.5,
+          67.0
+        ],
+        [
+          147.5,
+          117.5
+        ],
+        [
+          90.0,
+          117.5
+        ]
+      ],
+      "text": "8",
+      "confidence": 0.9747085571289062,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          157.0,
+          73.0
+        ],
+        [
+          188.0,
+          73.0
+        ],
+        [
+          188.0,
+          109.0
+        ],
+        [
+          157.0,
+          109.0
+        ]
+      ],
+      "text": "8",
+      "confidence": 0.5608885884284973,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          7.0,
+          131.5
+        ],
+        [
+          204.0,
+          134.0
+        ],
+        [
+          203.0,
+          199.0
+        ],
+        [
+          6.5,
+          196.5
+        ]
+      ],
+      "text": "GOLD",
+      "confidence": 0.9850414544343948,
+      "role": "embedded_or_outside_title",
+      "naming": false,
+      "repair": false
+    },
+    {
+      "polygon": [
+        [
+          31.0,
+          221.0
+        ],
+        [
+          189.0,
+          221.0
+        ],
+        [
+          189.0,
+          250.0
+        ],
+        [
+          31.0,
+          250.0
+        ]
+      ],
+      "text": "888 G0LD",
+      "confidence": 0.9798894226551056,
+      "role": "title",
+      "naming": true,
+      "repair": true
+    },
+    {
+      "polygon": [
+        [
+          32.0,
+          266.0
+        ],
+        [
+          188.5,
+          266.0
+        ],
+        [
+          188.5,
+          281.0
+        ],
+        [
+          32.0,
+          281.0
+        ]
+      ],
+      "text": "PRAGMATIC PLAY",
+      "confidence": 0.9746848046779633,
+      "role": "vendor_or_footer",
+      "naming": false,
+      "repair": false
+    }
+  ]
+}

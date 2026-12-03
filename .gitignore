@@ -26,9 +26,13 @@ dist/
 *.safetensors
 /samples/
 /outputs/
+/review_packages/
 /reports/local-originals/
 /reports/sample_manifest.csv
 /reports/sample_contact_sheet.png
+/reports/phase1a1/
+/reports/phase1a2/
+/reports/phase1a3/
 
 # Local configuration and credentials
 .env

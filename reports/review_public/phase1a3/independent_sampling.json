@@ -1,0 +1,21 @@
+{
+  "seed": 2026120303,
+  "selection": "seeded shuffle, first 20 distinct source hashes",
+  "excluded_preview_and_diagnostic_names": [
+    "ppcs5triple8gold.webp",
+    "ppvs10fangfree.webp",
+    "ppvs20bl.webp",
+    "ppvs20devilic.webp",
+    "ppvs20ekingrr.webp",
+    "ppvs20maskgame.webp",
+    "ppvs20rainbowg.webp",
+    "ppvs20shootstars.webp",
+    "ppvs20wraanu.webp",
+    "ppvs25goldpartya.webp",
+    "ppvs25samurai.webp",
+    "ppvs5spjoker.webp",
+    "ppvswaysdogs.webp",
+    "ppvswayslight.webp"
+  ],
+  "eligible_name_count": 605
+}
